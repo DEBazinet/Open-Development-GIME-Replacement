@@ -1,0 +1,8 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "coco2") (type "KiCad") (uri "${KIPRJMOD}/../symbol-libs/coco2.kicad_sym") (options "") (descr ""))
+	(lib (name "Memory_ROM_Tandy") (type "Legacy") (uri "${KIPRJMOD}/../symbol-libs/Memory_ROM_Tandy.lib") (options "") (descr ""))
+	(lib (name "custom_dac") (type "Legacy") (uri "${KIPRJMOD}/../symbol-libs/custom_dac.lib") (options "") (descr ""))
+	(lib (name "coco2-rescue") (type "Legacy") (uri "${KIPRJMOD}/coco2-rescue.lib") (options "") (descr ""))
+	(lib (name "TS5A3166DBVR_Breakout") (type "KiCad") (uri "C:/Users/Dwigh/Desktop/coco_motherboards-main/26-313xB modded for CoCoTang/symbol-libs") (options "") (descr ""))
+)
