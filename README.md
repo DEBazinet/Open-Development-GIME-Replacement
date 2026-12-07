@@ -17,3 +17,8 @@ Requirements:
 Initial conclusion from Requirements:
 - does the requirement to support both on GIME memory and CoCo3 expansion memory de facto imply to different designs?
 
+
+Investigation hardware:
+- an inexpensive PLCC-68 plug is required: Part Number EPL-0068 at e-PBoard Design, Unit Cost $21.25USD (https://www.epboard.com/eproducts/parts/EPL-0068.htm)?
+- plug adpater and GIME carrier designs
+- 32 channel logic analyzer: Digilent Digital Discovery (https://digilent.com/reference/test-and-measurement/digital-discovery/start?srsltid=AY6E962de_ZVTEwY7EdNLCJqUZk6qi3-0MrZxbnsjetoN5XuYWFVuwA4)?
