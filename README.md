@@ -6,7 +6,9 @@ CoCoTang (https://github.com/lfantoniosi/CoCoTANG) development by @BlueTip info 
 The Original First Steps, prior to @BlueTip's work, are at https://github.com/DEBazinet/Open-Development-GIME-Replacement/blob/09293bdcc362dede12f55277b8a9c1db454af432/Original_First_Steps.md
 
 Existing solutions:
+
 Ed Snider's GIME-X, currently not available, at https://thezippsterzone.com/2019/03/27/gime-x/amp/
+
 AC's 8-bit Zone's GIME-Z at https://cocobits.org/products/gime-z-upgrade-for-the-color-computer-3
 
 Additionally, as there was no where else to put it for now, there is a copy of Rocky Hill's 26-313xB CoCo2 motherboard which has integrated Daiquiri and Pepper circuitry and CoCoTang, all in through hole, at [KiCad/26-313xB modded for CoCoTang
