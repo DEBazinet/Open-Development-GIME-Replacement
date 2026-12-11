@@ -15,3 +15,11 @@ As such, it can also be implemented as a GIME replacement. The inital though was
 
 As of 11 Dec 2026 the primary work is by @Bluetip and documented on the CoCo Discord Hardware-general channel at https://discord.com/channels/301741082600013824/301743394055651330
 
+Tang Nano 20K information us at https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/nano-20k.html
+
+The Tang Nano 20K's FPGA, GoWin GW2AR Arora 2 information is at https://www.gowinsemi.com/en/product/arora-ii-fpga/
+
+
+
+
+
