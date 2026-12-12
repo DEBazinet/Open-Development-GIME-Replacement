@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PLCC-68 Plug") (type "KiCad") (uri "${KIPRJMOD}/PLCC-68 Plug.kicad_sym") (options "") (descr ""))
+)
