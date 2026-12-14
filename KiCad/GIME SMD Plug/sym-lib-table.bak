@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "GIME Plug") (type "KiCad") (uri "${KIPRJMOD}/GIME Plug.kicad_sym") (options "") (descr ""))
+)
