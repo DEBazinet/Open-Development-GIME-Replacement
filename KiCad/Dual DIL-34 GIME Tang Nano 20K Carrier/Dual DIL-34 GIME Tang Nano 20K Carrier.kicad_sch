@@ -5,1031 +5,6 @@
 	(uuid "7a6785b1-1514-406c-a89a-db8df3071305")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x06"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x06"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x06_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 1.27 -8.89)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_02x08_Counter_Clockwise"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 1.27 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_02x08_Counter_Clockwise"
-				(at 1.27 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x08, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_02x08_Counter_Clockwise_1_1"
-				(rectangle
-					(start -1.27 8.89)
-					(end 3.81 -11.43)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -10.033)
-					(end 0 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 7.747)
-					(end 2.54 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -7.493)
-					(end 2.54 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -10.033)
-					(end 2.54 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -10.16 180)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -7.62 180)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 7.62 180)
-					(length 3.81)
-					(name "Pin_16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_02x17_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -2754,615 +1729,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Network08"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "RN"
-				(at -12.7 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Network08"
-				(at 10.16 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_THT:R_Array_SIP9"
-				(at 12.065 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "8 resistor network, star topology, bussed resistors, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R network star-topology"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R?Array?SIP*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Network08_0_1"
-				(rectangle
-					(start -11.43 -3.175)
-					(end 8.89 3.175)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -10.922 1.524)
-					(end -9.398 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -10.16 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.16 1.524) (xy -10.16 2.286) (xy -7.62 2.286) (xy -7.62 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -10.16 -2.54) (xy -10.16 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -8.382 1.524)
-					(end -6.858 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -7.62 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 1.524) (xy -7.62 2.286) (xy -5.08 2.286) (xy -5.08 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -2.54) (xy -7.62 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -5.842 1.524)
-					(end -4.318 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -5.08 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 1.524) (xy -5.08 2.286) (xy -2.54 2.286) (xy -2.54 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -5.08 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.302 1.524)
-					(end -1.778 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.524) (xy -2.54 2.286) (xy 0 2.286) (xy 0 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -2.54 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.762 1.524)
-					(end 0.762 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.524) (xy 0 2.286) (xy 2.54 2.286) (xy 2.54 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 1.778 1.524)
-					(end 3.302 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.524) (xy 2.54 2.286) (xy 5.08 2.286) (xy 5.08 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 4.318 1.524)
-					(end 5.842 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 5.08 2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 1.524) (xy 5.08 2.286) (xy 7.62 2.286) (xy 7.62 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 6.858 1.524)
-					(end 8.382 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 7.62 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_Network08_1_1"
-				(pin passive line
-					(at -10.16 5.08 270)
-					(length 2.54)
-					(name "common"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -5.08 90)
-					(length 1.27)
-					(name "R1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -5.08 90)
-					(length 1.27)
-					(name "R2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 90)
-					(length 1.27)
-					(name "R3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -5.08 90)
-					(length 1.27)
-					(name "R4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "R5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 1.27)
-					(name "R6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 90)
-					(length 1.27)
-					(name "R7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 90)
-					(length 1.27)
-					(name "R8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "FPGA_Common:MMBT3904-TP"
 			(pin_names
 				(offset 0.254)
@@ -4095,537 +2461,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Logic_LevelTranslator:LSF0108PW"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -6.35 16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LSF0108PW"
-				(at 3.81 16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/LSF0108.pdf"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "8-bit Bidirectional Voltage Level Translator, Auto Direction Sensing, 0 to +5V, 100MHz , TSSOP-20"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Nexperia open-drain push-pull"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*TSSOP*4.4x6.5mm*P0.65mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LSF0108PW_0_1"
-				(rectangle
-					(start -7.62 15.24)
-					(end 7.62 -15.24)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.54 1.016) (xy -0.762 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.016) (xy -2.54 -1.016) (xy -2.54 0) (xy -4.572 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.016) (xy 1.016 0) (xy 1.016 -2.032) (xy -0.762 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.016) (xy -0.762 0) (xy -0.762 2.032) (xy 1.016 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.016) (xy 2.794 1.016) (xy 2.794 0) (xy 4.064 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0) (xy 2.794 -1.016) (xy 1.016 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LSF0108PW_1_1"
-				(pin power_in line
-					(at 0 -17.78 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 17.78 270)
-					(length 2.54)
-					(name "RefA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 7.62 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "A3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "A4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "A6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 -7.62 0)
-					(length 2.54)
-					(name "A7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -10.16 -10.16 0)
-					(length 2.54)
-					(name "A8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 -10.16 180)
-					(length 2.54)
-					(name "B8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 -7.62 180)
-					(length 2.54)
-					(name "B7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "B6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "B5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "B4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "B3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "B2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 7.62 180)
-					(length 2.54)
-					(name "B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 2.54 17.78 270)
-					(length 2.54)
-					(name "RefB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 10.16 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -5822,13 +3657,13 @@
 		(uuid "01536d02-96a0-499a-b3b0-d2d99905aed2")
 	)
 	(junction
-		(at 238.125 80.01)
+		(at 234.95 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "026bb773-7985-4f08-a1c2-6d8622a48178")
 	)
 	(junction
-		(at 236.855 50.8)
+		(at 234.95 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04b91d9b-a58f-49a3-8099-3ed6a7d42f56")
@@ -5840,7 +3675,7 @@
 		(uuid "06b47894-4c81-487b-91c5-c582bfa63675")
 	)
 	(junction
-		(at 238.76 35.56)
+		(at 234.95 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3681f021-a2cd-405a-968c-50ca380e1165")
@@ -5852,28 +3687,16 @@
 		(uuid "60fa7ffc-019e-48a8-8af1-c6d7dafedc2c")
 	)
 	(junction
-		(at 68.58 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e44215c-ae2c-4298-8938-4d20b7350012")
-	)
-	(junction
-		(at 236.22 27.94)
+		(at 234.95 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac09deea-15a0-4361-85da-275da0197cf5")
 	)
 	(junction
-		(at 239.395 58.42)
+		(at 234.95 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfe1f8b0-fc09-4d6e-8aec-82a7c1852328")
-	)
-	(junction
-		(at 57.15 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ebbde1d9-0aaf-4f9e-b579-efd777d5a23d")
 	)
 	(junction
 		(at 186.69 138.43)
@@ -5894,6 +3717,10 @@
 		(uuid "09357520-98a4-435c-a620-836ade8d7133")
 	)
 	(no_connect
+		(at 149.86 31.75)
+		(uuid "0f9bcb32-45ee-4e7e-9c97-af7970ca78a6")
+	)
+	(no_connect
 		(at 238.76 151.13)
 		(uuid "11d27595-7364-4f69-89e1-63e1d4b3eaf9")
 	)
@@ -5906,10 +3733,6 @@
 		(uuid "1a4ed581-26b7-4d16-980f-393918725a4d")
 	)
 	(no_connect
-		(at 44.704 88.138)
-		(uuid "1f7f4bff-6beb-42b4-9386-0b823ac6ed9e")
-	)
-	(no_connect
 		(at 271.78 118.11)
 		(uuid "310be0e8-2893-4534-8a71-6663fc8d6bae")
 	)
@@ -5918,12 +3741,8 @@
 		(uuid "3b86e392-ef68-4d85-808d-5da4a6be4158")
 	)
 	(no_connect
-		(at 143.51 96.52)
+		(at 150.622 99.06)
 		(uuid "4d5aca41-4a16-436f-aeb4-8276e695c541")
-	)
-	(no_connect
-		(at 44.704 85.598)
-		(uuid "56d5c8f8-c9e5-4062-b529-32faa38367ab")
 	)
 	(no_connect
 		(at 271.78 138.43)
@@ -5942,20 +3761,12 @@
 		(uuid "5edc24c6-0b27-4eb2-9725-013377713d4e")
 	)
 	(no_connect
-		(at 44.704 93.218)
-		(uuid "67c832dd-76d6-4656-8794-24ece9489fc7")
+		(at 149.86 44.45)
+		(uuid "6181806e-3911-4eab-a600-2e3aff06da5b")
 	)
 	(no_connect
 		(at 226.06 113.03)
 		(uuid "6a535799-fd11-470d-8989-8a4247419450")
-	)
-	(no_connect
-		(at 44.704 90.678)
-		(uuid "71eeed85-7996-4992-911e-14b4a9364334")
-	)
-	(no_connect
-		(at 165.1 138.43)
-		(uuid "725bc919-55b2-4805-80e8-e68b0bed0171")
 	)
 	(no_connect
 		(at 259.08 146.05)
@@ -5966,16 +3777,16 @@
 		(uuid "7b041349-beeb-45b2-932e-6d190696da1f")
 	)
 	(no_connect
+		(at 149.86 41.91)
+		(uuid "86f00b88-61c4-495a-b2af-7b0ba0d81a19")
+	)
+	(no_connect
 		(at 238.76 148.59)
 		(uuid "92b5ccd8-9478-4e89-8a27-72f5889c2d7b")
 	)
 	(no_connect
 		(at 271.78 113.03)
 		(uuid "9ddaa0c1-e1af-4b80-963f-693214d0eb0f")
-	)
-	(no_connect
-		(at 44.704 83.058)
-		(uuid "9e1876c1-7832-42a3-8c99-3325e2500acc")
 	)
 	(no_connect
 		(at 238.76 113.03)
@@ -5986,20 +3797,8 @@
 		(uuid "a6cd0e24-3f65-49f5-a68c-790ba32ccebc")
 	)
 	(no_connect
-		(at 32.004 93.218)
-		(uuid "ad49c262-72a1-4198-be8b-895247860321")
-	)
-	(no_connect
 		(at 259.08 115.57)
 		(uuid "b454dcfb-e63e-4e0c-b261-667bf1c438f6")
-	)
-	(no_connect
-		(at 44.704 80.518)
-		(uuid "bd517f20-9459-4ff6-b7fd-e9a3e1a1f911")
-	)
-	(no_connect
-		(at 93.98 138.43)
-		(uuid "d0c71618-0e6c-41a5-b59f-0f75cfa2ab9e")
 	)
 	(no_connect
 		(at 226.06 115.57)
@@ -6010,10 +3809,6 @@
 		(uuid "e79bf82d-9e4d-46cc-beb9-d7f05982d807")
 	)
 	(no_connect
-		(at 118.11 96.52)
-		(uuid "f303c8fc-314e-4bed-b0e0-8ac5bbbd4852")
-	)
-	(no_connect
 		(at 226.06 151.13)
 		(uuid "f652e2e8-2562-40c3-b5dc-a6c12e4a6933")
 	)
@@ -6021,23 +3816,9 @@
 		(at 271.78 140.97)
 		(uuid "fdacce62-1e7e-4d9d-899a-ef82f8143e05")
 	)
-	(no_connect
-		(at 44.704 95.758)
-		(uuid "fdb3aeb9-a733-488f-9d29-bbaf713a35a5")
-	)
 	(wire
 		(pts
-			(xy 241.3 35.56) (xy 238.76 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "056085fc-6d08-42b0-8622-43f959df9e3b")
-	)
-	(wire
-		(pts
-			(xy 238.125 80.01) (xy 240.665 80.01)
+			(xy 234.95 80.01) (xy 237.49 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6047,27 +3828,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 67.31) (xy 68.58 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0651f500-70fa-48bc-87ac-3f649ec4bb73")
-	)
-	(wire
-		(pts
-			(xy 68.58 81.28) (xy 69.85 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fd6feb2-d4b1-4f89-b333-5485dc249c1f")
-	)
-	(wire
-		(pts
-			(xy 233.68 27.94) (xy 236.22 27.94)
+			(xy 232.41 27.94) (xy 234.95 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6077,27 +3838,7 @@
 	)
 	(wire
 		(pts
-			(xy 239.395 58.42) (xy 239.395 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50be6137-9556-4d15-ace6-41dcef4e85e1")
-	)
-	(wire
-		(pts
-			(xy 82.55 67.31) (xy 82.55 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "679effcc-16aa-4729-92cd-8ea05782099a")
-	)
-	(wire
-		(pts
-			(xy 243.205 87.63) (xy 240.665 87.63)
+			(xy 240.03 87.63) (xy 234.95 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6107,7 +3848,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.855 58.42) (xy 239.395 58.42)
+			(xy 234.95 58.42) (xy 239.395 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6127,7 +3868,7 @@
 	)
 	(wire
 		(pts
-			(xy 235.331 50.8) (xy 236.855 50.8)
+			(xy 232.791 50.8) (xy 236.855 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6137,27 +3878,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.935 58.42) (xy 239.395 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a97d510d-a7cb-4137-939e-ac18c9202b36")
-	)
-	(wire
-		(pts
-			(xy 57.15 81.28) (xy 68.58 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a97e1261-4913-4eac-afc4-c93a7ac3064c")
-	)
-	(wire
-		(pts
-			(xy 235.585 80.01) (xy 238.125 80.01)
+			(xy 232.41 80.01) (xy 234.95 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6167,17 +3888,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 35.56) (xy 238.76 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1e14a9d-f91e-4f6f-adf9-98ae9e953204")
-	)
-	(wire
-		(pts
-			(xy 236.22 27.94) (xy 238.76 27.94)
+			(xy 234.95 27.94) (xy 237.49 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6187,7 +3898,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 35.56) (xy 238.76 35.56)
+			(xy 234.95 35.56) (xy 240.03 35.56)
 		)
 		(stroke
 			(width 0)
@@ -6204,26 +3915,6 @@
 			(type default)
 		)
 		(uuid "ea21370c-65a0-4c9a-aef2-7d90b7911d89")
-	)
-	(wire
-		(pts
-			(xy 236.855 50.8) (xy 239.395 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea32cf2d-7046-41ad-8323-1c6edf8db27e")
-	)
-	(wire
-		(pts
-			(xy 240.665 87.63) (xy 240.665 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebb9e35f-1db6-4c63-a32f-a370af516c36")
 	)
 	(wire
 		(pts
@@ -6244,16 +3935,6 @@
 			(type default)
 		)
 		(uuid "f32c33e0-0f7f-4597-b30e-172e3eaeb2ba")
-	)
-	(wire
-		(pts
-			(xy 68.58 67.31) (xy 82.55 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fada6552-f767-44da-b7ae-96149626bf20")
 	)
 	(label "G"
 		(at 259.08 151.13 180)
@@ -6304,30 +3985,6 @@
 			(justify right)
 		)
 		(uuid "de08d6a7-d692-4883-998c-0285a0aa800d")
-	)
-	(global_label "R_CVBS_33"
-		(shape input)
-		(at 93.98 173.99 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "01cbcde6-64dc-4aa2-a5f2-3de423f3feb1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.5325 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(global_label "MP5_33"
 		(shape input)
@@ -6401,30 +4058,6 @@
 			)
 		)
 	)
-	(global_label "A6"
-		(shape input)
-		(at 68.58 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "06a4fa93-e216-4517-96c3-963e4d973558")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 68.58 188.1633 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "A1"
 		(shape output)
 		(at 238.76 140.97 0)
@@ -6449,33 +4082,9 @@
 			)
 		)
 	)
-	(global_label "MSEL2"
-		(shape input)
-		(at 115.316 53.086 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0a00306e-f514-4934-b77f-4d4037a1de43")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.2833 53.086 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "~{HS_33}"
 		(shape input)
-		(at 118.11 81.28 180)
+		(at 125.222 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6485,7 +4094,7 @@
 		)
 		(uuid "0b8f3b83-daa1-4559-8ec4-7316c5fca9cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.1982 81.28 0)
+			(at 116.3102 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6499,7 +4108,7 @@
 	)
 	(global_label "MP0_33"
 		(shape output)
-		(at 48.768 27.94 0)
+		(at 55.88 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6509,7 +4118,7 @@
 		)
 		(uuid "0be3cd96-04af-4e6e-bc82-c51d77d0ba99")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 27.94 0)
+			(at 65.4491 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6518,6 +4127,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "~{DATA_OE}"
+		(shape input)
+		(at 76.2 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0caeb670-d7ab-48a5-92b9-204291ecf929")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.1629 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -6534,30 +4167,6 @@
 		(uuid "0cccade0-8d8b-4afa-b1af-1c79e66b4962")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 219.484 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A0"
-		(shape input)
-		(at 53.34 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "111320a2-2991-45b7-aeb1-62ef8c89a29e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.34 188.1633 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6619,7 +4228,7 @@
 	)
 	(global_label "Q_33"
 		(shape input)
-		(at 118.11 83.82 180)
+		(at 125.222 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6629,55 +4238,7 @@
 		)
 		(uuid "1172d051-a8c3-49ab-8307-b53634aee73e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.4077 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MP3_33"
-		(shape output)
-		(at 140.716 35.306 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "141838bd-40c4-4260-9ab3-d4a84094e68b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 35.306 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "A11"
-		(shape input)
-		(at 30.48 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "151f8d24-5d15-4032-9855-aca2aa0304a6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 188.6108 90)
+			(at 117.5197 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +4274,7 @@
 			)
 		)
 	)
-	(global_label "MSEL0_33"
+	(global_label "~{MP_LO_OE}"
 		(shape output)
 		(at 93.98 166.37 180)
 		(fields_autoplaced yes)
@@ -6763,7 +4324,7 @@
 	)
 	(global_label "FIRQ_33"
 		(shape input)
-		(at 235.331 50.8 180)
+		(at 232.791 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6773,55 +4334,7 @@
 		)
 		(uuid "1701a74d-c7a6-4024-a2ef-3940bb7fc429")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 224.6653 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "AUDIO_33"
-		(shape input)
-		(at 165.1 156.21 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1722c121-599d-4023-92e3-7675523ec03a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.0962 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "A5"
-		(shape input)
-		(at 66.04 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "175b5fd9-5078-412e-8591-ece2d231052e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 188.1633 90)
+			(at 222.1253 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6835,7 +4348,7 @@
 	)
 	(global_label "MP7_33"
 		(shape output)
-		(at 48.768 45.72 0)
+		(at 55.88 45.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6845,7 +4358,7 @@
 		)
 		(uuid "17ec6f08-9962-484f-9905-6e1a96c8db7b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 45.72 0)
+			(at 65.4491 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6857,33 +4370,9 @@
 			)
 		)
 	)
-	(global_label "MP6_33"
-		(shape output)
-		(at 140.716 42.926 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "19cbab2e-520c-4926-92a7-ab7d02e140bd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 42.926 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "SERNT"
+	(global_label "~{SERNT}"
 		(shape input)
-		(at 115.316 35.306 180)
+		(at 124.46 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6893,7 +4382,7 @@
 		)
 		(uuid "1a935260-ab57-4172-994f-445dc2f9f321")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.4042 35.306 0)
+			(at 115.5482 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6907,7 +4396,7 @@
 	)
 	(global_label "D0_33"
 		(shape bidirectional)
-		(at 69.85 83.82 180)
+		(at 76.2 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6917,7 +4406,7 @@
 		)
 		(uuid "1c23c1aa-4a7c-43b4-8efc-9f906ccc3ab2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 83.82 0)
+			(at 66.2374 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6929,7 +4418,7 @@
 			)
 		)
 	)
-	(global_label "MSEL1_33"
+	(global_label "~{MP_HI_OE}"
 		(shape output)
 		(at 93.98 168.91 180)
 		(fields_autoplaced yes)
@@ -6979,7 +4468,7 @@
 	)
 	(global_label "S0_33"
 		(shape input)
-		(at 118.11 88.9 180)
+		(at 125.222 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6989,7 +4478,7 @@
 		)
 		(uuid "1eb29992-1d09-48d4-8578-81c634dbc32b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.3192 88.9 0)
+			(at 116.4312 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7003,7 +4492,7 @@
 	)
 	(global_label "A10"
 		(shape input)
-		(at 67.31 40.132 180)
+		(at 76.2 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7013,7 +4502,7 @@
 		)
 		(uuid "205ba496-3432-4d6e-8837-066be47b79cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.8172 40.132 0)
+			(at 69.7072 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7051,7 +4540,7 @@
 	)
 	(global_label "MP3_33"
 		(shape output)
-		(at 92.71 35.052 0)
+		(at 101.6 36.83 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7061,7 +4550,7 @@
 		)
 		(uuid "225a8c01-0ca3-4192-be50-ef8ca6e463c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 35.052 0)
+			(at 111.1691 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7097,30 +4586,6 @@
 			)
 		)
 	)
-	(global_label "A8"
-		(shape input)
-		(at 22.86 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "25a04db6-286e-4c60-b8d0-afd6e2646219")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.86 187.4013 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "S1"
 		(shape input)
 		(at 238.76 146.05 0)
@@ -7142,6 +4607,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "R/~{W}_33"
+		(shape input)
+		(at 165.1 146.05 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "26cf76ce-26f8-42a3-9ad5-704b4cec4764")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.0629 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -7265,9 +4754,9 @@
 			)
 		)
 	)
-	(global_label "~{HALT}"
-		(shape output)
-		(at 204.47 151.13 180)
+	(global_label "MP6_33"
+		(shape input)
+		(at 93.98 161.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7275,9 +4764,9 @@
 			)
 			(justify right)
 		)
-		(uuid "35d3b28a-fca4-4e33-baa4-506003e9a6bb")
+		(uuid "34dfb100-45fb-4a40-89f2-26b805c517b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.87 151.13 0)
+			(at 84.4109 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7285,13 +4774,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "A6"
 		(shape input)
-		(at 23.368 43.18 180)
+		(at 30.48 43.18 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7301,7 +4790,7 @@
 		)
 		(uuid "368a3c95-0e75-4d6f-be0a-bd0767b60556")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 43.18 0)
+			(at 25.1967 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +4804,7 @@
 	)
 	(global_label "D1_33"
 		(shape bidirectional)
-		(at 69.85 86.36 180)
+		(at 76.2 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7325,7 +4814,7 @@
 		)
 		(uuid "37bc1308-d781-49b6-a59a-5aa7fe9ec6a3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 86.36 0)
+			(at 66.2374 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7339,7 +4828,7 @@
 	)
 	(global_label "~{HS}"
 		(shape output)
-		(at 143.51 81.28 0)
+		(at 150.622 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7349,7 +4838,7 @@
 		)
 		(uuid "38ee048b-1dca-417b-a4d3-99a093b1f138")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 149.0352 81.28 0)
+			(at 156.1472 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7361,7 +4850,7 @@
 			)
 		)
 	)
-	(global_label "KEYINT"
+	(global_label "~{KEYINT}"
 		(shape output)
 		(at 226.06 138.43 180)
 		(fields_autoplaced yes)
@@ -7411,7 +4900,7 @@
 	)
 	(global_label "A1"
 		(shape input)
-		(at 23.368 30.48 180)
+		(at 30.48 30.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7421,7 +4910,7 @@
 		)
 		(uuid "4166acb5-37a2-455f-a33e-efbabe938a72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 30.48 0)
+			(at 25.1967 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7435,7 +4924,7 @@
 	)
 	(global_label "D4_33"
 		(shape bidirectional)
-		(at 69.85 93.98 180)
+		(at 76.2 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7445,7 +4934,31 @@
 		)
 		(uuid "41fc5305-30c7-4e71-997c-0bb5f4362a4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 93.98 0)
+			(at 66.2374 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MP2_33"
+		(shape input)
+		(at 93.98 151.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "431ae675-e373-4020-bfb5-069f8e5135fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 84.4109 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7459,7 +4972,7 @@
 	)
 	(global_label "A3"
 		(shape input)
-		(at 23.368 35.56 180)
+		(at 30.48 35.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7469,55 +4982,7 @@
 		)
 		(uuid "43a50ed3-9d78-44b9-9d19-71b7a7b8deb0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A9"
-		(shape input)
-		(at 25.4 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "43dc71cf-6422-4c8b-82ae-cb0615f4a0cb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 25.4 187.4013 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "~{HALT}"
-		(shape input)
-		(at 115.316 42.926 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "457569fe-9dda-49b4-b436-4da4b1069c9d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.916 42.926 0)
+			(at 25.1967 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7531,7 +4996,7 @@
 	)
 	(global_label "~{RESET}"
 		(shape input)
-		(at 115.316 30.226 180)
+		(at 124.46 29.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7541,31 +5006,7 @@
 		)
 		(uuid "46d5ad7c-14eb-4cbd-a4c1-8e4046e92638")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.5857 30.226 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A14"
-		(shape input)
-		(at 38.1 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "47536cd9-9796-4108-88cf-e7017d007a17")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 38.1 188.6108 90)
+			(at 115.7297 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7579,7 +5020,7 @@
 	)
 	(global_label "MP1_33"
 		(shape output)
-		(at 92.71 29.972 0)
+		(at 101.6 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7589,31 +5030,7 @@
 		)
 		(uuid "478261ff-5872-4748-b6f2-dd63e2854370")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 29.972 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MP4_33"
-		(shape output)
-		(at 140.716 37.846 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "47e90032-9daf-4cf2-93e6-f55e2a694d90")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 37.846 0)
+			(at 111.1691 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7649,9 +5066,57 @@
 			)
 		)
 	)
+	(global_label "~{MP_LO_OE}"
+		(shape input)
+		(at 30.48 53.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "48aa8520-2b1e-45bc-9c38-6f74d261d4e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 18.7943 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{MP_HI_OE}"
+		(shape input)
+		(at 76.2 54.61 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "48b26a20-41c0-46ae-9492-9f2f30d005e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.5143 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "A13"
 		(shape input)
-		(at 67.31 32.512 180)
+		(at 76.2 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7661,7 +5126,7 @@
 		)
 		(uuid "496d9be0-7794-4172-aea1-dd2a5d581850")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.8172 32.512 0)
+			(at 69.7072 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7675,7 +5140,7 @@
 	)
 	(global_label "MP6_33"
 		(shape output)
-		(at 92.71 42.672 0)
+		(at 101.6 44.45 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7685,7 +5150,7 @@
 		)
 		(uuid "49b043d8-5ddd-406d-98a5-bff11618a7e7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 42.672 0)
+			(at 111.1691 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7697,9 +5162,33 @@
 			)
 		)
 	)
+	(global_label "~{DATA_OE}"
+		(shape output)
+		(at 93.98 173.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4a358f49-3dcd-4907-bf89-98063f946b2d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.9429 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "~{FS_33}"
 		(shape input)
-		(at 118.11 78.74 180)
+		(at 125.222 81.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7709,7 +5198,7 @@
 		)
 		(uuid "4ac21327-3618-4aa6-bc10-39d5423de42c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.4401 78.74 0)
+			(at 116.5521 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7771,7 +5260,7 @@
 	)
 	(global_label "RESET_33"
 		(shape input)
-		(at 235.585 80.01 180)
+		(at 232.41 80.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7781,7 +5270,55 @@
 		)
 		(uuid "4cb68ea4-1480-4600-bde8-ff5420b98c1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.4681 80.01 0)
+			(at 220.2931 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{KEYINT}_33"
+		(shape input)
+		(at 165.1 138.43 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4d1abeaf-0ce4-403c-8d38-6355061c8733")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.7043 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{RESET}_33"
+		(shape input)
+		(at 165.1 148.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4d4a2f1f-0730-439b-bd70-687b953c482e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.3697 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7819,7 +5356,7 @@
 	)
 	(global_label "MP3_33"
 		(shape output)
-		(at 48.768 35.56 0)
+		(at 55.88 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7829,7 +5366,7 @@
 		)
 		(uuid "4e263639-2526-4380-8b4e-dea4d8cf7624")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 35.56 0)
+			(at 65.4491 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7841,33 +5378,9 @@
 			)
 		)
 	)
-	(global_label "~{SLENB}"
-		(shape input)
-		(at 115.316 32.766 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50ec71e8-8a7e-4905-b826-95bbd65862bb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.3437 32.766 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "D6"
 		(shape bidirectional)
-		(at 90.17 99.06 0)
+		(at 101.6 96.52 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7877,7 +5390,7 @@
 		)
 		(uuid "52dd01c2-da36-477b-8b5f-ba94204ac8e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 99.06 0)
+			(at 108.176 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7891,7 +5404,7 @@
 	)
 	(global_label "D5"
 		(shape bidirectional)
-		(at 90.17 96.52 0)
+		(at 101.6 93.98 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7901,7 +5414,7 @@
 		)
 		(uuid "54d5595b-0cb5-4763-bacb-c73e4a4d1d1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 96.52 0)
+			(at 108.176 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7915,7 +5428,7 @@
 	)
 	(global_label "D7_33"
 		(shape bidirectional)
-		(at 69.85 101.6 180)
+		(at 76.2 99.06 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7925,7 +5438,7 @@
 		)
 		(uuid "5577843c-a8d0-4ece-bc76-c9cdbd21476c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 101.6 0)
+			(at 66.2374 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7937,19 +5450,19 @@
 			)
 		)
 	)
-	(global_label "MSEL1"
+	(global_label "~{KEYINT}_33"
 		(shape output)
-		(at 32.004 88.138 180)
+		(at 149.86 39.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "571f93e9-7a6e-488a-95a7-9cf4ac17a814")
+		(uuid "55c6478e-8993-4142-9328-132bee41ea1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.9713 88.138 0)
+			(at 140.4643 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8009,6 +5522,54 @@
 			)
 		)
 	)
+	(global_label "R/~{W}_33"
+		(shape output)
+		(at 149.86 26.67 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58e287e0-55d2-4780-8a20-f7227d879b5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.8229 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{RESET}_33"
+		(shape output)
+		(at 149.86 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5add3263-cad9-4d85-8355-1621c6297850")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.1297 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "IRQ_33"
 		(shape output)
 		(at 93.98 171.45 180)
@@ -8035,7 +5596,7 @@
 	)
 	(global_label "MP2_33"
 		(shape output)
-		(at 48.768 33.02 0)
+		(at 55.88 33.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8045,7 +5606,7 @@
 		)
 		(uuid "5bd135c4-b192-4b3a-b5a8-a809b320209a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 33.02 0)
+			(at 65.4491 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8059,7 +5620,7 @@
 	)
 	(global_label "R{slash}~{W}"
 		(shape input)
-		(at 115.316 27.686 180)
+		(at 124.46 26.67 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8069,7 +5630,7 @@
 		)
 		(uuid "5c4db917-6563-4e94-a319-eea4139c6cf6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.2789 27.686 0)
+			(at 117.4229 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8081,33 +5642,9 @@
 			)
 		)
 	)
-	(global_label "~{NMI}"
-		(shape output)
-		(at 204.47 148.59 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5df6dd84-5100-4b34-89fc-6e87b613f281")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.8419 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "A12"
 		(shape input)
-		(at 67.31 45.212 180)
+		(at 76.2 46.99 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8117,7 +5654,7 @@
 		)
 		(uuid "5f3654f4-871d-4a23-95c5-4bee32c607dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.8172 45.212 0)
+			(at 69.7072 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8131,7 +5668,7 @@
 	)
 	(global_label "S1_33"
 		(shape input)
-		(at 118.11 91.44 180)
+		(at 125.222 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8141,7 +5678,7 @@
 		)
 		(uuid "600c3e23-e865-4a95-bd11-d25fabe82e54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.3192 91.44 0)
+			(at 116.4312 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8155,7 +5692,7 @@
 	)
 	(global_label "A11"
 		(shape input)
-		(at 67.31 42.672 180)
+		(at 76.2 44.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8165,7 +5702,7 @@
 		)
 		(uuid "6023120c-182c-4126-93b3-02f3480dafeb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.8172 42.672 0)
+			(at 69.7072 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8179,7 +5716,7 @@
 	)
 	(global_label "~{RESET}"
 		(shape output)
-		(at 253.365 87.63 0)
+		(at 250.19 87.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8189,7 +5726,7 @@
 		)
 		(uuid "64ec1617-a829-41ed-8817-8da8708555d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.0953 87.63 0)
+			(at 258.9203 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8203,7 +5740,7 @@
 	)
 	(global_label "A7"
 		(shape input)
-		(at 23.368 45.72 180)
+		(at 30.48 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8213,7 +5750,31 @@
 		)
 		(uuid "6a118bdd-f892-4959-af68-94f2a09aaed5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 45.72 0)
+			(at 25.1967 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{SERNT}_33"
+		(shape input)
+		(at 93.98 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a700878-04d8-47ac-8395-7988773aed43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.0682 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8227,7 +5788,7 @@
 	)
 	(global_label "MP2_33"
 		(shape output)
-		(at 92.71 32.512 0)
+		(at 101.6 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8237,7 +5798,7 @@
 		)
 		(uuid "6b767272-6a58-43c9-92d1-608c515aa749")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 32.512 0)
+			(at 111.1691 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8275,7 +5836,7 @@
 	)
 	(global_label "MP4_33"
 		(shape output)
-		(at 92.71 37.592 0)
+		(at 101.6 39.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8285,7 +5846,7 @@
 		)
 		(uuid "7212f998-c867-49ce-ab45-da9486fa1518")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 37.592 0)
+			(at 111.1691 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8299,7 +5860,7 @@
 	)
 	(global_label "S2"
 		(shape output)
-		(at 143.51 93.98 0)
+		(at 150.622 96.52 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8309,7 +5870,7 @@
 		)
 		(uuid "738f40df-4038-47d9-9fe7-1dea6ad15547")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.9142 93.98 0)
+			(at 156.0262 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8323,7 +5884,7 @@
 	)
 	(global_label "~{IRQ}"
 		(shape output)
-		(at 251.46 35.56 0)
+		(at 250.19 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8333,7 +5894,7 @@
 		)
 		(uuid "740e1779-6c41-409a-ae10-bc273a0229f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.6505 35.56 0)
+			(at 256.3805 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8345,33 +5906,9 @@
 			)
 		)
 	)
-	(global_label "A15"
-		(shape input)
-		(at 35.56 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "74395301-2808-4fe7-8bce-54b9333fdb64")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.56 188.6108 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "A4"
 		(shape input)
-		(at 23.368 38.1 180)
+		(at 30.48 38.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8381,31 +5918,7 @@
 		)
 		(uuid "783fa601-8da0-4c45-8932-9fbf8551f998")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A4"
-		(shape input)
-		(at 63.5 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ae0f7c5-42f4-41cd-9202-ef708c90f971")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 188.1633 90)
+			(at 25.1967 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8443,7 +5956,7 @@
 	)
 	(global_label "D2_33"
 		(shape bidirectional)
-		(at 69.85 88.9 180)
+		(at 76.2 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8453,31 +5966,7 @@
 		)
 		(uuid "7fc01f78-f1ef-4084-b4c8-17a3dda48cd2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MP6_33"
-		(shape input)
-		(at 93.98 161.29 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "834b6203-e13d-445e-8e65-30237e593473")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.4109 161.29 0)
+			(at 66.2374 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8502,30 +5991,6 @@
 		(uuid "8376d1b2-783d-4160-99d9-ad708c21b07b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 85.0682 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A3"
-		(shape input)
-		(at 60.96 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "846a22ba-54b7-4208-8ed2-c454f88d2aeb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.96 188.1633 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8585,9 +6050,9 @@
 			)
 		)
 	)
-	(global_label "A7"
+	(global_label "R{slash}~{W}"
 		(shape input)
-		(at 71.12 182.88 270)
+		(at 76.2 104.14 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8595,9 +6060,9 @@
 			)
 			(justify right)
 		)
-		(uuid "87ef520d-b658-48d6-8a00-2bf63382e505")
+		(uuid "87d0ce17-d462-4968-a5b7-d8347804cf71")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 188.1633 90)
+			(at 69.1629 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8611,7 +6076,7 @@
 	)
 	(global_label "IRQ_33"
 		(shape input)
-		(at 233.68 27.94 180)
+		(at 232.41 27.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8621,7 +6086,7 @@
 		)
 		(uuid "89aa017d-fec2-43be-b206-b9e5af032585")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 224.1029 27.94 0)
+			(at 222.8329 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8635,7 +6100,7 @@
 	)
 	(global_label "A0"
 		(shape input)
-		(at 23.368 27.94 180)
+		(at 30.48 27.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8645,7 +6110,7 @@
 		)
 		(uuid "8c77dcf9-b226-4bd5-9f48-36433094f42c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 27.94 0)
+			(at 25.1967 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8731,7 +6196,7 @@
 	)
 	(global_label "MP6_33"
 		(shape output)
-		(at 48.768 43.18 0)
+		(at 55.88 43.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8741,7 +6206,7 @@
 		)
 		(uuid "917ff18e-a76a-4cc9-aa8f-da869c24528c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 43.18 0)
+			(at 65.4491 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8777,30 +6242,6 @@
 			)
 		)
 	)
-	(global_label "~{SLENB}"
-		(shape output)
-		(at 204.47 146.05 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "94c7be32-ec04-48ad-8530-a755277769f4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.4977 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "D6"
 		(shape bidirectional)
 		(at 238.76 130.81 0)
@@ -8814,30 +6255,6 @@
 		(uuid "954a3bb1-c318-4f1e-b7b1-84b92bb16806")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 245.336 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MP1_33"
-		(shape output)
-		(at 140.716 30.226 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9571d21b-6010-4e8a-a152-98b81ff83ee5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 30.226 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8873,33 +6290,9 @@
 			)
 		)
 	)
-	(global_label "MP7_33"
-		(shape output)
-		(at 140.716 45.466 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "998326fd-717d-4b33-9578-add9a8bda7fd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 45.466 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "D5_33"
 		(shape bidirectional)
-		(at 69.85 96.52 180)
+		(at 76.2 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8909,7 +6302,7 @@
 		)
 		(uuid "9abcfdc6-21b5-4d4a-9210-69136d59e1f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 96.52 0)
+			(at 66.2374 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8921,33 +6314,9 @@
 			)
 		)
 	)
-	(global_label "MSEL1_33"
+	(global_label "~{KEYINT}"
 		(shape input)
-		(at 32.004 83.058 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9ac87069-27a8-4ebb-915e-7054882ee62a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.5847 83.058 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "KEYINT"
-		(shape input)
-		(at 115.316 40.386 180)
+		(at 124.46 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8957,7 +6326,7 @@
 		)
 		(uuid "9c9479f0-fbe5-457c-b4d7-39fce54d596b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.9203 40.386 0)
+			(at 115.0643 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8971,7 +6340,7 @@
 	)
 	(global_label "MP5_33"
 		(shape output)
-		(at 48.768 40.64 0)
+		(at 55.88 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8981,7 +6350,7 @@
 		)
 		(uuid "9d19db53-9fd2-414a-aed7-9fe9804130c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 40.64 0)
+			(at 65.4491 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8995,7 +6364,7 @@
 	)
 	(global_label "A8"
 		(shape input)
-		(at 67.31 35.052 180)
+		(at 76.2 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9005,7 +6374,7 @@
 		)
 		(uuid "9d1c2450-cc1b-49cc-af43-fafa74bec360")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.0267 35.052 0)
+			(at 70.9167 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9019,7 +6388,7 @@
 	)
 	(global_label "Q"
 		(shape output)
-		(at 143.51 83.82 0)
+		(at 150.622 86.36 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9029,7 +6398,7 @@
 		)
 		(uuid "a0122e49-2087-4157-b46b-359d1198d579")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.8257 83.82 0)
+			(at 154.9377 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9041,57 +6410,9 @@
 			)
 		)
 	)
-	(global_label "MSEL2"
-		(shape output)
-		(at 32.004 90.678 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a469f326-dc9d-40e8-b81c-2b1d6d61e1f1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.9713 90.678 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "B_CHR_33"
-		(shape input)
-		(at 204.47 113.03 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a4b2edc9-4eac-4d89-963b-adea88a9e215")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.9901 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "~{FIRQ}"
 		(shape output)
-		(at 252.095 58.42 0)
+		(at 249.555 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9101,7 +6422,7 @@
 		)
 		(uuid "a64737f5-4d31-4263-8ede-6de05668f83e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 259.3741 58.42 0)
+			(at 256.8341 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,30 +6482,6 @@
 			)
 		)
 	)
-	(global_label "MSEL0_33"
-		(shape input)
-		(at 32.004 80.518 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a735b467-1201-4a00-9431-76b14f77ed05")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.5847 80.518 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "S0"
 		(shape input)
 		(at 226.06 148.59 180)
@@ -9206,30 +6503,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "MP2_33"
-		(shape output)
-		(at 140.716 32.766 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a7f1bb8a-5293-4bf4-bfc0-701067ef5a83")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 32.766 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -9259,7 +6532,7 @@
 	)
 	(global_label "A5"
 		(shape input)
-		(at 23.368 40.64 180)
+		(at 30.48 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9269,7 +6542,7 @@
 		)
 		(uuid "aa180a4b-7697-4969-ace1-2d716efa629f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 40.64 0)
+			(at 25.1967 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9305,30 +6578,6 @@
 			)
 		)
 	)
-	(global_label "MP2_33"
-		(shape input)
-		(at 93.98 151.13 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "af8b396b-11ad-4791-9909-94b6b8111838")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.4109 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "A6"
 		(shape output)
 		(at 259.08 123.19 180)
@@ -9353,9 +6602,9 @@
 			)
 		)
 	)
-	(global_label "AUDIO_33"
+	(global_label "MP7_33"
 		(shape input)
-		(at 204.47 118.11 180)
+		(at 93.98 163.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9363,9 +6612,33 @@
 			)
 			(justify right)
 		)
-		(uuid "b414531b-343c-471c-a57c-4df6793f4067")
+		(uuid "b4fee26b-3d86-46bc-975a-a2376388fab6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 192.4738 118.11 0)
+			(at 84.4109 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{CART}_33"
+		(shape output)
+		(at 149.86 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b54e3a7c-aae1-4340-a181-75ce513f6ee3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.2786 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9379,7 +6652,7 @@
 	)
 	(global_label "D0"
 		(shape bidirectional)
-		(at 90.17 83.82 0)
+		(at 101.6 81.28 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9389,7 +6662,7 @@
 		)
 		(uuid "b5ca7ea4-ac7c-4741-80ab-2e35606f2e7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 83.82 0)
+			(at 108.176 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9403,7 +6676,7 @@
 	)
 	(global_label "MP5_33"
 		(shape output)
-		(at 92.71 40.132 0)
+		(at 101.6 41.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9413,7 +6686,7 @@
 		)
 		(uuid "b79c6f2e-92e1-4517-b062-525272dc0174")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 40.132 0)
+			(at 111.1691 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9425,9 +6698,57 @@
 			)
 		)
 	)
+	(global_label "~{CART}_33"
+		(shape input)
+		(at 165.1 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b7abeaa7-2e28-40e7-ab26-bbe0d5ea48d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.5186 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{SERNT}_33"
+		(shape output)
+		(at 149.86 34.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9d5e25d-abe5-41c6-9fbc-0777487224e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.9482 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "A15"
 		(shape input)
-		(at 67.31 27.432 180)
+		(at 76.2 29.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9437,7 +6758,7 @@
 		)
 		(uuid "ba1cb9dd-01c8-4092-bc71-5f1239238396")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.8172 27.432 0)
+			(at 69.7072 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9451,7 +6772,7 @@
 	)
 	(global_label "MP1_33"
 		(shape output)
-		(at 48.768 30.48 0)
+		(at 55.88 30.48 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9461,7 +6782,7 @@
 		)
 		(uuid "bc450477-8486-4fc4-9cb1-630617805113")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 30.48 0)
+			(at 65.4491 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,7 +6796,7 @@
 	)
 	(global_label "D6_33"
 		(shape bidirectional)
-		(at 69.85 99.06 180)
+		(at 76.2 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9485,55 +6806,7 @@
 		)
 		(uuid "be0e085b-c3ed-489e-a33b-7bae2738db3e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MSEL0"
-		(shape output)
-		(at 32.004 85.598 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bec3f990-fe34-4a78-8ce5-0faa0bfac137")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.9713 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "G_Y_33"
-		(shape input)
-		(at 204.47 110.49 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bf450b1e-5689-4207-88c1-5d50b0b87cb5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.772 110.49 0)
+			(at 66.2374 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9547,7 +6820,7 @@
 	)
 	(global_label "A9"
 		(shape input)
-		(at 67.31 37.592 180)
+		(at 76.2 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9557,31 +6830,7 @@
 		)
 		(uuid "c384c5ca-834d-446e-9479-7f40b27fdfe1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.0267 37.592 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A10"
-		(shape input)
-		(at 27.94 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c3edc187-89cf-4853-9f11-ccc2a80c8a46")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 188.6108 90)
+			(at 70.9167 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9606,30 +6855,6 @@
 		(uuid "c444b147-95d7-4001-a55f-70f43c743b77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 220.7767 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "R_CVBS_33"
-		(shape input)
-		(at 204.47 115.57 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c4ddb597-b55d-4f41-95f1-c4c970e5326f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.0225 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9689,33 +6914,9 @@
 			)
 		)
 	)
-	(global_label "A13"
-		(shape input)
-		(at 40.64 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c7929334-57cf-4279-afaa-d9340dcf915c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 188.6108 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "E_33"
 		(shape input)
-		(at 118.11 86.36 180)
+		(at 125.222 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9725,7 +6926,7 @@
 		)
 		(uuid "c82be56d-a967-4c03-bdea-5c392cd961a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.5892 86.36 0)
+			(at 117.7012 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9761,33 +6962,9 @@
 			)
 		)
 	)
-	(global_label "B_CHR_33"
-		(shape input)
-		(at 165.1 148.59 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cbc7b25f-9b4f-42e1-b2ed-501959277ba7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.5799 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "D3"
 		(shape bidirectional)
-		(at 90.17 91.44 0)
+		(at 101.6 88.9 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9797,7 +6974,7 @@
 		)
 		(uuid "cca065d5-bf6a-4f2c-8a9c-3904fa764391")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 91.44 0)
+			(at 108.176 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9859,79 +7036,7 @@
 	)
 	(global_label "A2"
 		(shape input)
-		(at 58.42 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d0b4c66c-7c5c-4a36-beec-295568cf2f4b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 188.1633 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "G_Y_33"
-		(shape input)
-		(at 165.1 146.05 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d1d193c6-a1bb-4742-b1a1-4688444ef1fe")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 174.798 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MP7_33"
-		(shape input)
-		(at 93.98 163.83 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d35b01ba-f5d1-44ab-8eca-d65bddf9c43b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.4109 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "A2"
-		(shape input)
-		(at 23.368 33.02 180)
+		(at 30.48 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9941,7 +7046,7 @@
 		)
 		(uuid "d5470aa8-8e4b-4caf-a31d-87e9bb943d23")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.0847 33.02 0)
+			(at 25.1967 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9955,7 +7060,7 @@
 	)
 	(global_label "D2"
 		(shape bidirectional)
-		(at 90.17 88.9 0)
+		(at 101.6 86.36 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9965,7 +7070,7 @@
 		)
 		(uuid "d5a822c3-b83c-4ea3-b480-a62359768d62")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 88.9 0)
+			(at 108.176 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9979,7 +7084,7 @@
 	)
 	(global_label "~{FS}"
 		(shape output)
-		(at 143.51 78.74 0)
+		(at 150.622 81.28 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9989,55 +7094,7 @@
 		)
 		(uuid "d5f343f8-d999-4310-b801-74e3db7c229e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.7933 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MP5_33"
-		(shape output)
-		(at 140.716 40.386 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d718ee77-d86d-416e-813d-1567bf2f4b77")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 40.386 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MP0_33"
-		(shape output)
-		(at 140.716 27.686 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d8167b23-576e-4210-80a6-4c30e3eb721b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.2851 27.686 0)
+			(at 155.9053 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10051,7 +7108,7 @@
 	)
 	(global_label "D1"
 		(shape bidirectional)
-		(at 90.17 86.36 0)
+		(at 101.6 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10061,7 +7118,7 @@
 		)
 		(uuid "d83fc237-50cb-4f71-900e-29787a88fc10")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 86.36 0)
+			(at 108.176 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10075,7 +7132,7 @@
 	)
 	(global_label "S1"
 		(shape output)
-		(at 143.51 91.44 0)
+		(at 150.622 93.98 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10085,7 +7142,7 @@
 		)
 		(uuid "d860d5b1-e171-4935-b464-b73a020b6e18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.9142 91.44 0)
+			(at 156.0262 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10099,7 +7156,7 @@
 	)
 	(global_label "S2_33"
 		(shape input)
-		(at 118.11 93.98 180)
+		(at 125.222 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10109,7 +7166,7 @@
 		)
 		(uuid "da2978f6-6c53-40d1-8b6c-caee3c7d844a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.3192 93.98 0)
+			(at 116.4312 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10134,30 +7191,6 @@
 		(uuid "db163f0a-bb2b-482a-94a2-130eac89dfce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 219.484 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "MSEL0"
-		(shape input)
-		(at 23.368 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "de94fdba-ef78-44e7-bd17-52d0362e3e04")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 14.3353 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10195,7 +7228,7 @@
 	)
 	(global_label "D4"
 		(shape bidirectional)
-		(at 90.17 93.98 0)
+		(at 101.6 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10205,7 +7238,7 @@
 		)
 		(uuid "dfca4da3-8120-417c-b67b-75c7fa318829")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 93.98 0)
+			(at 108.176 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10267,7 +7300,7 @@
 	)
 	(global_label "MP4_33"
 		(shape output)
-		(at 48.768 38.1 0)
+		(at 55.88 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10277,7 +7310,7 @@
 		)
 		(uuid "e49f1600-5028-4b9e-9b48-c9d66186cc03")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.3371 38.1 0)
+			(at 65.4491 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10409,30 +7442,6 @@
 			)
 		)
 	)
-	(global_label "~{NMI}"
-		(shape input)
-		(at 115.316 45.466 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e8bc71c9-ad2d-4fb1-aa95-0b7c1bc24dd8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.9441 45.466 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "A14"
 		(shape output)
 		(at 259.08 133.35 180)
@@ -10459,7 +7468,7 @@
 	)
 	(global_label "E"
 		(shape output)
-		(at 143.51 86.36 0)
+		(at 150.622 88.9 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10469,7 +7478,7 @@
 		)
 		(uuid "e90b13b4-d619-45ce-b9fc-e9d0affe55e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.6442 86.36 0)
+			(at 154.7562 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10529,31 +7538,7 @@
 			)
 		)
 	)
-	(global_label "A12"
-		(shape input)
-		(at 33.02 182.118 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eb10bb59-fd85-4124-8fdf-a3ed48f60417")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.02 188.6108 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SERNT"
+	(global_label "~{SERNT}"
 		(shape output)
 		(at 238.76 138.43 0)
 		(fields_autoplaced yes)
@@ -10579,7 +7564,7 @@
 	)
 	(global_label "MP7_33"
 		(shape output)
-		(at 92.71 45.212 0)
+		(at 101.6 46.99 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10589,7 +7574,7 @@
 		)
 		(uuid "eebe08e8-e7c2-42e1-b5ac-e41a2977cca5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 45.212 0)
+			(at 111.1691 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10603,7 +7588,7 @@
 	)
 	(global_label "D7"
 		(shape bidirectional)
-		(at 90.17 101.6 0)
+		(at 101.6 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10613,7 +7598,7 @@
 		)
 		(uuid "f0d30397-684b-4ed6-880f-50c7b7e59f7c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.746 101.6 0)
+			(at 108.176 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10622,30 +7607,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "A1"
-		(shape input)
-		(at 55.88 182.88 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f2bf7ad0-2c9d-4343-8238-83bad3861132")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.88 188.1633 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -10673,33 +7634,9 @@
 			)
 		)
 	)
-	(global_label "MSEL1"
-		(shape input)
-		(at 67.31 52.832 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f63c2780-b18d-40e0-b2a0-f8537b3e6b5b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.2773 52.832 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "~{CART}"
 		(shape input)
-		(at 115.316 37.846 180)
+		(at 124.46 36.83 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10709,7 +7646,7 @@
 		)
 		(uuid "f679ea6f-2d3b-4b6c-bb45-6acce9e82a31")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.7346 37.846 0)
+			(at 116.8786 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10723,7 +7660,7 @@
 	)
 	(global_label "S0"
 		(shape output)
-		(at 143.51 88.9 0)
+		(at 150.622 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10733,7 +7670,7 @@
 		)
 		(uuid "f715ae61-6a3a-4822-b320-44fa2daf7572")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.9142 88.9 0)
+			(at 156.0262 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10747,7 +7684,7 @@
 	)
 	(global_label "MP0_33"
 		(shape output)
-		(at 92.71 27.432 0)
+		(at 101.6 29.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10757,7 +7694,7 @@
 		)
 		(uuid "f74ce143-97dd-467e-bbb5-84b922adf4c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.2791 27.432 0)
+			(at 111.1691 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10795,7 +7732,7 @@
 	)
 	(global_label "D3_33"
 		(shape bidirectional)
-		(at 69.85 91.44 180)
+		(at 76.2 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10805,7 +7742,7 @@
 		)
 		(uuid "fd3239f0-1465-4f6a-ac81-9e2146bf4423")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.8874 91.44 0)
+			(at 66.2374 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10819,7 +7756,7 @@
 	)
 	(global_label "A14"
 		(shape input)
-		(at 67.31 29.972 180)
+		(at 76.2 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10829,7 +7766,7 @@
 		)
 		(uuid "fdf8abc9-75e2-4c9d-89e6-a3456c44bc0e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.8172 29.972 0)
+			(at 69.7072 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10843,7 +7780,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 238.125 76.2 0)
+		(at 234.95 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10852,8 +7789,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "001faf07-1b38-4cf5-85bc-ae1854598063")
-		(property "Reference" "R18"
-			(at 240.157 76.2 90)
+		(property "Reference" "R28"
+			(at 236.982 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10863,7 +7800,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 238.125 76.2 90)
+			(at 234.95 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10873,7 +7810,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 236.347 76.2 90)
+			(at 233.172 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10884,7 +7821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.125 76.2 0)
+			(at 234.95 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10895,7 +7832,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.125 76.2 0)
+			(at 234.95 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10914,7 +7851,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R18")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -10922,7 +7859,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 60.452 0)
+		(at 88.9 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10932,7 +7869,7 @@
 		(dnp no)
 		(uuid "039d00a4-759f-4b9b-bab7-b121c7a15884")
 		(property "Reference" "#PWR093"
-			(at 80.01 66.802 0)
+			(at 88.9 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10943,7 +7880,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 64.262 0)
+			(at 88.9 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10953,7 +7890,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 60.452 0)
+			(at 88.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10964,7 +7901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 60.452 0)
+			(at 88.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10975,7 +7912,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 60.452 0)
+			(at 88.9 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10999,7 +7936,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:SN74LVC245AN")
-		(at 36.068 40.64 0)
+		(at 43.18 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11009,8 +7946,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05b4eee9-368f-45f6-818f-2644f0f604b4")
-		(property "Reference" "U4"
-			(at 38.2113 24.13 0)
+		(property "Reference" "U2"
+			(at 45.3233 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11021,8 +7958,7 @@
 			)
 		)
 		(property "Value" "74LVC245"
-			(at 38.0874 22.86 0)
-			(hide yes)
+			(at 45.3233 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11033,7 +7969,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 36.068 59.69 0)
+			(at 43.18 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11044,7 +7980,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf"
-			(at 36.068 48.26 0)
+			(at 43.18 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11055,7 +7991,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 36.068 40.64 0)
+			(at 43.18 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11128,7 +8064,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -11223,7 +8159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "098d240b-bd28-48d6-b03c-f17decbaae59")
-		(property "Reference" "C16"
+		(property "Reference" "C5"
 			(at 53.34 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11287,7 +8223,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C16")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -11470,88 +8406,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "12a1ffc4-a85f-4e9c-9abb-6725fa5be990")
-		(property "Reference" "J1"
-			(at 209.55 141.224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03"
-			(at 209.296 143.256 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 209.55 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "370cb6f8-ec42-4310-8b10-a344467309e7")
-		)
-		(pin "3"
-			(uuid "1ed2e46a-bebf-475d-a1ae-48ca1bb6fa31")
-		)
-		(pin "2"
-			(uuid "67e27d9b-351e-4ea5-b1f3-b466b45d8ebe")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 30.48 154.94 0)
 		(unit 1)
@@ -11562,7 +8416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1431e9b4-1780-4ec2-9ba0-329db0443a12")
-		(property "Reference" "R25"
+		(property "Reference" "R30"
 			(at 32.512 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11624,84 +8478,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 53.34 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "147c7fce-d531-4fca-a536-95fc0f9568b2")
-		(property "Reference" "#PWR0131"
-			(at 53.34 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 49.53 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e93a6986-69e7-4a37-b53b-3c827d16edd9")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR0131")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -11709,7 +8486,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 44.704 77.978 270)
+		(at 88.9 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11717,9 +8494,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "162b6769-23e8-424c-b5ac-0b995a9dbe10")
-		(property "Reference" "#PWR075"
-			(at 40.894 77.978 0)
+		(uuid "1438fc4f-80f5-4782-832b-0c9dcb9fb649")
+		(property "Reference" "#PWR0109"
+			(at 88.9 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11730,18 +8507,17 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 46.228 77.978 90)
+			(at 88.9 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 44.704 77.978 0)
+			(at 88.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11752,7 +8528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.704 77.978 0)
+			(at 88.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11763,7 +8539,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.704 77.978 0)
+			(at 88.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11774,12 +8550,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "58d4e385-cc88-42d5-86ea-68ba6f48b426")
+			(uuid "1f48fc09-074e-45c7-b3c4-18ccfe9a4dc0")
 		)
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR075")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -11862,84 +8638,6 @@
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
 					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 32.004 77.978 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1959a814-53d8-4a7f-8a21-7766da7dcd78")
-		(property "Reference" "#PWR064"
-			(at 25.654 77.978 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 28.194 77.978 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 32.004 77.978 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 32.004 77.978 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 32.004 77.978 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "51e7da46-8b49-4c5c-ad62-f797f8691c47")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -12101,87 +8799,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 57.15 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21411ce8-2398-44e3-a4fd-16a9bb3934ab")
-		(property "Reference" "R19"
-			(at 59.182 77.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "200K"
-			(at 57.15 77.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 55.372 77.47 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 57.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b33e0a95-d3ae-46d2-b62e-0f2b2a9a797e")
-		)
-		(pin "2"
-			(uuid "3839b8fe-5d1d-4d09-830b-a0ab95359f94")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 239.395 60.96 0)
+		(at 234.95 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12191,7 +8810,7 @@
 		(dnp no)
 		(uuid "231f944b-290c-4bbe-9478-04c55ecd3850")
 		(property "Reference" "#PWR0138"
-			(at 239.395 67.31 0)
+			(at 234.95 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12202,7 +8821,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 239.395 64.77 0)
+			(at 234.95 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12212,7 +8831,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 239.395 60.96 0)
+			(at 234.95 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12223,7 +8842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 239.395 60.96 0)
+			(at 234.95 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12234,7 +8853,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 239.395 60.96 0)
+			(at 234.95 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12258,7 +8877,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 130.81 71.12 0)
+		(at 137.922 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12268,7 +8887,7 @@
 		(dnp no)
 		(uuid "24bdb6c7-ed98-48b1-b793-1fcd71edcd93")
 		(property "Reference" "#PWR0108"
-			(at 130.81 74.93 0)
+			(at 137.922 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12279,7 +8898,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 130.81 67.31 0)
+			(at 137.922 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12289,7 +8908,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 71.12 0)
+			(at 137.922 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12300,7 +8919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 71.12 0)
+			(at 137.922 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12311,7 +8930,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 71.12 0)
+			(at 137.922 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12334,8 +8953,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Logic_LevelTranslator:LSF0108PW")
-		(at 80.01 91.44 0)
+		(lib_id "power:GND")
+		(at 124.46 31.75 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12343,32 +8962,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3647668e-7871-4ac9-96c7-b12e7aab38ed")
-		(property "Reference" "U1"
-			(at 82.1533 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LSF0108PW"
-			(at 82.1533 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 80.01 109.22 0)
+		(uuid "3636ae93-f949-460a-9ca7-2e3c46dc2a39")
+		(property "Reference" "#PWR0112"
+			(at 118.11 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12378,8 +8974,19 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/LSF0108.pdf"
-			(at 80.01 111.76 0)
+		(property "Value" "GND"
+			(at 120.65 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12389,8 +8996,19 @@
 				)
 			)
 		)
-		(property "Description" "8-bit Bidirectional Voltage Level Translator, Auto Direction Sensing, 0 to +5V, 100MHz , TSSOP-20"
-			(at 80.01 114.3 0)
+		(property "Datasheet" ""
+			(at 124.46 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12401,69 +9019,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1e096814-71bf-4098-b84f-2cb5c8229e70")
-		)
-		(pin "7"
-			(uuid "f391fa09-141d-4756-bc55-5d1f298908f6")
-		)
-		(pin "3"
-			(uuid "3eeb459e-ba54-4c8e-ab04-9d3f906fdff5")
-		)
-		(pin "16"
-			(uuid "a0aa60b2-699d-4d89-b97e-30fa982abe3c")
-		)
-		(pin "17"
-			(uuid "b7890380-5b0b-4035-af10-0fb5d7876730")
-		)
-		(pin "19"
-			(uuid "0372bc14-3d16-496b-b41d-e22bb6d039e3")
-		)
-		(pin "14"
-			(uuid "e8e31b85-fe52-4d9a-9d17-8196482b8492")
-		)
-		(pin "5"
-			(uuid "d93d3316-69cd-4770-a8c4-f5598d3cd89c")
-		)
-		(pin "11"
-			(uuid "f46bbaf5-b9dc-4423-a5a9-bfd49167d79a")
-		)
-		(pin "13"
-			(uuid "1ba5b7cf-efc7-4af2-bc83-6ba23836082a")
-		)
-		(pin "6"
-			(uuid "f665834d-f5c4-4e8e-ac47-d6fe4dd4f6bf")
-		)
-		(pin "9"
-			(uuid "bb1eaf31-4fd5-4ec1-bef5-29febdc325ec")
-		)
-		(pin "2"
-			(uuid "ab5fd717-d29f-4c10-936d-ba56b60a4210")
-		)
-		(pin "8"
-			(uuid "5650a750-da50-4b49-884c-9a13bc023715")
-		)
-		(pin "4"
-			(uuid "35cffd03-0c96-49e1-a6db-5d54b4babcae")
-		)
-		(pin "10"
-			(uuid "b4a8ccc9-6227-4f8e-bea6-3791b0d761c3")
-		)
-		(pin "12"
-			(uuid "4b698ed5-8c39-4594-9c77-ba531028a954")
-		)
-		(pin "15"
-			(uuid "2af911ae-713a-4a70-95f8-78dd6544818a")
-		)
-		(pin "18"
-			(uuid "8dc53229-6484-47df-99f5-a08b139d63f5")
-		)
-		(pin "20"
-			(uuid "9a5b6247-88d8-4654-bd14-10772ebea121")
+			(uuid "ba2751ba-4846-4775-a127-dde83fc2ebb9")
 		)
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U1")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -12481,7 +9042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3960a682-ece9-4e8e-9623-67b64bbb5420")
-		(property "Reference" "C14"
+		(property "Reference" "C3"
 			(at 35.56 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12545,7 +9106,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C14")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -12553,7 +9114,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 128.016 20.066 0)
+		(at 137.16 19.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12563,7 +9124,7 @@
 		(dnp no)
 		(uuid "3b734094-df66-46f5-89d8-be95fc782daa")
 		(property "Reference" "#PWR0106"
-			(at 128.016 23.876 0)
+			(at 137.16 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12574,7 +9135,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 128.016 16.256 0)
+			(at 137.16 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12584,7 +9145,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.016 20.066 0)
+			(at 137.16 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12595,7 +9156,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.016 20.066 0)
+			(at 137.16 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12606,7 +9167,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.016 20.066 0)
+			(at 137.16 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12630,7 +9191,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 128.016 60.706 0)
+		(at 137.16 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12640,7 +9201,7 @@
 		(dnp no)
 		(uuid "3c87e218-cb2d-4bb3-9fcf-d0547b5a2042")
 		(property "Reference" "#PWR0107"
-			(at 128.016 67.056 0)
+			(at 137.16 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12651,7 +9212,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.016 64.516 0)
+			(at 137.16 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12661,7 +9222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.016 60.706 0)
+			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12672,7 +9233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.016 60.706 0)
+			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12683,7 +9244,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.016 60.706 0)
+			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12707,7 +9268,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:SN74LVC245AN")
-		(at 130.81 91.44 0)
+		(at 137.922 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12717,8 +9278,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f3e1c7a-29f5-4aaf-a56e-7c793856d6e9")
-		(property "Reference" "U16"
-			(at 132.9533 74.93 0)
+		(property "Reference" "U6"
+			(at 140.0653 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12729,8 +9290,7 @@
 			)
 		)
 		(property "Value" "74HCT245"
-			(at 132.8294 73.66 0)
-			(hide yes)
+			(at 140.0653 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12741,7 +9301,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 130.81 110.49 0)
+			(at 137.922 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12752,7 +9312,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf"
-			(at 130.81 99.06 0)
+			(at 137.922 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12763,7 +9323,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 91.44 0)
+			(at 137.922 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12836,7 +9396,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U16")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -12914,83 +9474,6 @@
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 57.15 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4afc0cdf-b6b1-459c-b62a-567da5ba92f1")
-		(property "Reference" "#PWR0115"
-			(at 57.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 57.15 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 57.15 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e845a92e-4e55-4eaa-92fe-c5ef7fc9f75b")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -13075,7 +9558,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 238.125 72.39 0)
+		(at 234.95 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13085,7 +9568,7 @@
 		(dnp no)
 		(uuid "5526d1be-658f-4909-bc42-34ce2feb4205")
 		(property "Reference" "#PWR0135"
-			(at 238.125 76.2 0)
+			(at 234.95 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13096,7 +9579,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 238.125 68.58 0)
+			(at 234.95 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13106,7 +9589,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.125 72.39 0)
+			(at 234.95 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13117,7 +9600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.125 72.39 0)
+			(at 234.95 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13128,7 +9611,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.125 72.39 0)
+			(at 234.95 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13228,8 +9711,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 77.47 73.66 0)
+		(lib_id "power:GND")
+		(at 124.46 52.07 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13237,9 +9720,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "59df4571-f642-4562-9eb7-9b9a848d7f92")
-		(property "Reference" "#PWR094"
-			(at 77.47 77.47 0)
+		(uuid "58e608ed-6942-4a47-9427-55bba8637527")
+		(property "Reference" "#PWR0105"
+			(at 118.11 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13249,18 +9732,19 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 77.47 69.85 0)
+		(property "Value" "GND"
+			(at 120.65 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 73.66 0)
+			(at 124.46 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13271,7 +9755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 73.66 0)
+			(at 124.46 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13282,7 +9766,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 73.66 0)
+			(at 124.46 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13293,12 +9777,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb635fbe-e67a-4d81-a5b4-e9ecc2f8e3ac")
+			(uuid "0abc84cf-5bec-46d2-a950-65b39d57385b")
 		)
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR094")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -13460,7 +9944,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:MMBT3904-TP")
-		(at 246.38 27.94 270)
+		(at 245.11 27.94 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13471,7 +9955,7 @@
 		(fields_autoplaced yes)
 		(uuid "623613f7-7d59-4d77-bc99-f9033f228493")
 		(property "Reference" "Q1"
-			(at 246.38 40.005 90)
+			(at 245.11 40.005 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13481,7 +9965,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 246.38 42.545 90)
+			(at 245.11 42.545 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13491,7 +9975,7 @@
 			)
 		)
 		(property "Footprint" "FPGA_Common:SOT-23_MCC"
-			(at 246.38 27.94 0)
+			(at 245.11 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13503,7 +9987,7 @@
 			)
 		)
 		(property "Datasheet" "MMBT3904-TP"
-			(at 246.38 27.94 0)
+			(at 245.11 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13515,7 +9999,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 246.38 27.94 0)
+			(at 245.11 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13538,83 +10022,6 @@
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 80.01 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "62f3d5f2-584f-4685-80c5-5ccd076d94cb")
-		(property "Reference" "#PWR095"
-			(at 80.01 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 80.01 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 80.01 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "847ede4b-3b65-4bb0-9318-aa1e5a1aa50b")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -13703,6 +10110,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 125.222 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cb82dd8-242d-408c-a603-484f170fd3ac")
+		(property "Reference" "#PWR0113"
+			(at 118.872 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.412 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.222 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.222 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.222 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3759a1e7-8215-42fe-affd-f18cb7f98bd7")
+		)
+		(instances
+			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
+				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 31.75 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -13773,88 +10258,6 @@
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
 					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 67.31 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e0b5d6e-ad50-468f-bf15-3328f645f64c")
-		(property "Reference" "C19"
-			(at 71.12 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "104"
-			(at 71.12 132.0799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 68.2752 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 67.31 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c4bd862e-b027-4add-b0ca-7f73f29f0da8")
-		)
-		(pin "1"
-			(uuid "1d0b23f6-f34e-4f1f-8f59-d97c89fff528")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -13949,7 +10352,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80abf7e8-cd20-452c-a3f0-0d067780a10e")
-		(property "Reference" "D4"
+		(property "Reference" "D1"
 			(at 170.18 126.0474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14013,7 +10416,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "D4")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -14098,7 +10501,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 23.368 50.8 90)
+		(at 30.48 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14108,7 +10511,7 @@
 		(dnp no)
 		(uuid "81f85682-8c26-4a94-84ab-f9b653809164")
 		(property "Reference" "#PWR035"
-			(at 27.178 50.8 0)
+			(at 34.29 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14119,7 +10522,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 19.558 50.8 90)
+			(at 26.67 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14130,7 +10533,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 23.368 50.8 0)
+			(at 30.48 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14141,7 +10544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 23.368 50.8 0)
+			(at 30.48 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14152,7 +10555,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 23.368 50.8 0)
+			(at 30.48 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14175,85 +10578,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 67.31 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "83fc9b47-4319-42f0-9010-a78875b4c147")
-		(property "Reference" "#PWR085"
-			(at 67.31 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 67.31 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d740c2f-f783-4bce-bbe5-adc6a8952818")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 118.11 104.14 270)
+		(at 125.222 106.68 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14263,7 +10589,7 @@
 		(dnp no)
 		(uuid "84bcac2d-9b5e-418a-b39f-5a4e234cf54a")
 		(property "Reference" "#PWR0104"
-			(at 111.76 104.14 0)
+			(at 118.872 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14274,7 +10600,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 104.14 90)
+			(at 121.412 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14285,7 +10611,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 104.14 0)
+			(at 125.222 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14296,7 +10622,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 104.14 0)
+			(at 125.222 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14307,7 +10633,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 104.14 0)
+			(at 125.222 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14407,87 +10733,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 57.15 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "893280d9-8d69-4974-aaba-16487b67ff95")
-		(property "Reference" "C33"
-			(at 54.102 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "104"
-			(at 54.102 86.106 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 58.1152 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 57.15 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d24eae2f-4729-45df-98b2-cea8d37d299f")
-		)
-		(pin "1"
-			(uuid "0374d0f1-d9a5-433e-8b6f-21eab0f8660d")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 167.64 123.19 0)
 		(unit 1)
@@ -14566,7 +10811,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 80.01 19.812 0)
+		(at 88.9 21.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14576,7 +10821,7 @@
 		(dnp no)
 		(uuid "9218e27c-ae41-4546-a2ec-8885e992b6fd")
 		(property "Reference" "#PWR090"
-			(at 80.01 23.622 0)
+			(at 88.9 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14587,7 +10832,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 80.01 16.002 0)
+			(at 88.9 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14597,7 +10842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 19.812 0)
+			(at 88.9 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14608,7 +10853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 19.812 0)
+			(at 88.9 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14619,7 +10864,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 19.812 0)
+			(at 88.9 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14643,7 +10888,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 238.76 38.1 0)
+		(at 234.95 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14653,7 +10898,7 @@
 		(dnp no)
 		(uuid "9783d12c-15aa-43d9-987a-62ebecc3001e")
 		(property "Reference" "#PWR0136"
-			(at 238.76 44.45 0)
+			(at 234.95 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14664,7 +10909,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 238.76 41.91 0)
+			(at 234.95 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14674,7 +10919,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 38.1 0)
+			(at 234.95 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14685,7 +10930,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 38.1 0)
+			(at 234.95 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14696,7 +10941,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.76 38.1 0)
+			(at 234.95 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14719,8 +10964,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 32.004 95.758 270)
+		(lib_id "FPGA_Common:SN74LVC245AN")
+		(at 88.9 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14728,9 +10973,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9f087105-c030-4aaf-8ccc-578165d6a64c")
-		(property "Reference" "#PWR070"
-			(at 25.654 95.758 0)
+		(fields_autoplaced yes)
+		(uuid "9d894659-896e-451a-a597-42941bb6afe0")
+		(property "Reference" "U4"
+			(at 91.0433 73.914 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC245"
+			(at 91.0433 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+			(at 88.9 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14740,30 +11008,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 28.194 95.758 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 32.004 95.758 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 32.004 95.758 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf"
+			(at 88.9 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14774,7 +11020,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 32.004 95.758 0)
+			(at 88.9 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14784,13 +11030,70 @@
 				)
 			)
 		)
+		(pin "4"
+			(uuid "da635c88-aa87-4f90-9174-098d4caeae40")
+		)
+		(pin "5"
+			(uuid "f509983c-2c98-4ba8-b3de-09ac715fc0ba")
+		)
+		(pin "6"
+			(uuid "fdec2d3f-59b1-4eb8-b02e-aed9959d16c3")
+		)
+		(pin "7"
+			(uuid "fb08dd51-a964-485c-8e13-52742243ccb7")
+		)
+		(pin "8"
+			(uuid "785a680a-7d77-4ab7-9d39-3cccb2ae49d3")
+		)
+		(pin "9"
+			(uuid "1f549642-3bff-4960-9192-ff62af01cc5b")
+		)
+		(pin "10"
+			(uuid "5e3e04f3-026a-4bf4-a487-d339e8df9aee")
+		)
+		(pin "11"
+			(uuid "e2283217-5f5d-4861-9afd-7c33534ec610")
+		)
+		(pin "12"
+			(uuid "b53736b5-d436-4f18-87dc-62e38ce5e0f9")
+		)
+		(pin "13"
+			(uuid "f07cf8bb-0912-4e63-9e46-9df2cdc5dbb7")
+		)
+		(pin "14"
+			(uuid "cdce68b7-7af5-4397-9c3d-d51a7491a3d0")
+		)
+		(pin "15"
+			(uuid "19d25e18-57ac-4251-9783-d6c5e621ee8a")
+		)
+		(pin "16"
+			(uuid "56805b77-4d71-47b0-8a96-90c59119733c")
+		)
+		(pin "18"
+			(uuid "a0f1cf7b-6610-4a58-8f3a-a6e8db747364")
+		)
+		(pin "17"
+			(uuid "2abae49d-fd85-403b-a3a4-b164f6dafa96")
+		)
+		(pin "3"
+			(uuid "c5201324-7f67-427f-ada7-fa8db197cb55")
+		)
+		(pin "2"
+			(uuid "266e00f3-24da-4f1f-b226-ea2f18ec0038")
+		)
 		(pin "1"
-			(uuid "f05560f6-5d57-4ef2-a7db-ecaa486509b4")
+			(uuid "34ad4bc6-b087-42bc-9786-03e72661b561")
+		)
+		(pin "20"
+			(uuid "a4d986f0-7471-420a-855f-22768bc16d71")
+		)
+		(pin "19"
+			(uuid "6e84cbc4-c33b-4230-9b14-9d58984e2fe0")
 		)
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR070")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -14798,7 +11101,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 240.665 90.17 0)
+		(at 234.95 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14808,7 +11111,7 @@
 		(dnp no)
 		(uuid "a0f7c393-5873-4adc-a2f1-880c2a6388c4")
 		(property "Reference" "#PWR0139"
-			(at 240.665 96.52 0)
+			(at 234.95 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14819,7 +11122,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 240.665 93.98 0)
+			(at 234.95 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14829,7 +11132,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.665 90.17 0)
+			(at 234.95 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14840,7 +11143,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.665 90.17 0)
+			(at 234.95 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14851,7 +11154,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 240.665 90.17 0)
+			(at 234.95 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14874,111 +11177,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Network08")
-		(at 33.02 177.038 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a20cdb96-2ba4-435b-bcb1-3388262a4ab9")
-		(property "Reference" "RN3"
-			(at 43.18 176.0219 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7K"
-			(at 43.18 178.5619 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP9"
-			(at 45.085 177.038 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
-			(at 33.02 177.038 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "8 resistor network, star topology, bussed resistors, small symbol"
-			(at 33.02 177.038 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "cd053055-97f6-438d-89fe-db662aee75be")
-		)
-		(pin "7"
-			(uuid "06df674f-76ef-4376-91ad-e78e2ed7fdce")
-		)
-		(pin "8"
-			(uuid "a46f5af1-a10f-4033-b8af-9a8d5c2d2dc2")
-		)
-		(pin "9"
-			(uuid "06db8648-9db0-4771-a951-cce51d61fcbb")
-		)
-		(pin "3"
-			(uuid "7d454acd-2a6b-4eb5-a901-a6450a96edad")
-		)
-		(pin "4"
-			(uuid "0ba1cba5-cdc0-42a8-9239-c33ae25a5ab0")
-		)
-		(pin "2"
-			(uuid "c0fdd43b-9237-4030-84b3-0f0788919e1e")
-		)
-		(pin "1"
-			(uuid "82307c45-3fb0-490a-8ed0-7a78fd024fe8")
-		)
-		(pin "5"
-			(uuid "30bc6181-66fb-4142-9250-0c12a247d858")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "RN3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
-		(at 67.31 50.292 90)
+		(at 76.2 52.07 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14988,7 +11188,7 @@
 		(dnp no)
 		(uuid "a249e76f-b437-4355-b768-0ea232e1c732")
 		(property "Reference" "#PWR089"
-			(at 71.12 50.292 0)
+			(at 80.01 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14999,7 +11199,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 63.5 50.292 90)
+			(at 72.39 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15010,7 +11210,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 50.292 0)
+			(at 76.2 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15021,7 +11221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 50.292 0)
+			(at 76.2 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15032,7 +11232,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 50.292 0)
+			(at 76.2 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15134,7 +11334,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 236.22 31.75 180)
+		(at 234.95 31.75 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15143,8 +11343,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a82bdaed-6326-4a35-902b-81a8b3dbb940")
-		(property "Reference" "R14"
-			(at 234.188 31.75 90)
+		(property "Reference" "R24"
+			(at 232.918 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15154,7 +11354,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 236.22 31.75 90)
+			(at 234.95 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15164,7 +11364,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 237.998 31.75 90)
+			(at 236.728 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15175,7 +11375,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 31.75 0)
+			(at 234.95 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15186,7 +11386,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 31.75 0)
+			(at 234.95 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15205,7 +11405,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R14")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -15223,7 +11423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a87f9b62-1813-4bfe-afbf-ff046ead6fd0")
-		(property "Reference" "U17"
+		(property "Reference" "U1"
 			(at 129.54 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15399,7 +11599,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U17")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -15483,85 +11683,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 22.86 171.958 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa8040ec-9bae-46f6-89c7-860a7f214b25")
-		(property "Reference" "#PWR0130"
-			(at 22.86 175.768 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 19.05 170.688 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 171.958 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 171.958 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 22.86 171.958 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59bbb55b-6b09-4816-9c04-c22dd4c811b5")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR0130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 36.068 60.96 0)
+		(at 43.18 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15571,7 +11694,7 @@
 		(dnp no)
 		(uuid "aa95a77d-74b1-4458-af92-68e184769b79")
 		(property "Reference" "#PWR072"
-			(at 36.068 67.31 0)
+			(at 43.18 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15582,7 +11705,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.068 64.77 0)
+			(at 43.18 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15592,7 +11715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.068 60.96 0)
+			(at 43.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15603,7 +11726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.068 60.96 0)
+			(at 43.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15614,7 +11737,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 36.068 60.96 0)
+			(at 43.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15637,8 +11760,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 244.475 80.01 270)
+		(lib_id "power:GND")
+		(at 88.9 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15646,9 +11769,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "adbd914b-b980-43d4-86db-3a92dac14df1")
-		(property "Reference" "R22"
-			(at 244.475 82.042 90)
+		(uuid "ac71f394-3944-4b94-97fc-787022a89493")
+		(property "Reference" "#PWR0120"
+			(at 88.9 120.65 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15657,8 +11781,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7K"
-			(at 244.475 80.01 90)
+		(property "Value" "GND"
+			(at 88.9 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15667,8 +11791,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 244.475 78.232 90)
+		(property "Footprint" ""
+			(at 88.9 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15679,7 +11803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 244.475 80.01 0)
+			(at 88.9 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15690,7 +11814,83 @@
 			)
 		)
 		(property "Description" ""
-			(at 244.475 80.01 0)
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa659337-c2f2-4db2-b689-432152393f4c")
+		)
+		(instances
+			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
+				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
+					(reference "#PWR0120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 241.3 80.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adbd914b-b980-43d4-86db-3a92dac14df1")
+		(property "Reference" "R27"
+			(at 241.173 77.978 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 241.3 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 241.3 78.232 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15709,7 +11909,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R22")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -15717,7 +11917,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 242.57 27.94 270)
+		(at 241.3 27.94 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15726,8 +11926,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae73f4ff-21b0-4855-91f1-b05f2f3d0475")
-		(property "Reference" "R20"
-			(at 242.57 29.972 90)
+		(property "Reference" "R23"
+			(at 241.554 25.908 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15737,7 +11937,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 242.57 27.94 90)
+			(at 241.3 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15747,7 +11947,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 242.57 26.162 90)
+			(at 241.3 26.162 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15758,7 +11958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 27.94 0)
+			(at 241.3 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15769,7 +11969,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 242.57 27.94 0)
+			(at 241.3 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15788,298 +11988,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 204.47 120.65 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "af280b95-69b2-427c-8864-c378a2561510")
-		(property "Reference" "#PWR0124"
-			(at 208.28 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 200.66 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 204.47 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d19f7127-0e33-47cb-b50b-b61256572bf8")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR0124")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
-		(at 209.55 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b1141aef-24ac-431b-89b9-7b3bb609aed9")
-		(property "Reference" "J10"
-			(at 209.55 105.664 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AV_HEADER"
-			(at 209.55 107.442 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
-			(at 209.55 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "3ec22e77-3d7e-4a81-9e18-e84bed2317cd")
-		)
-		(pin "1"
-			(uuid "846ca97d-74a5-439b-81c3-d379aff30d54")
-		)
-		(pin "4"
-			(uuid "a364b61d-4ac5-4e04-9779-c066a970ed30")
-		)
-		(pin "2"
-			(uuid "dcc68ec7-b53d-42b0-ad27-6feb2a797a3e")
-		)
-		(pin "3"
-			(uuid "5bafa182-a7a7-445b-8c22-e049aa205f5e")
-		)
-		(pin "5"
-			(uuid "8fd14cf1-b8f3-457b-9867-a8c78afed9f1")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x08_Counter_Clockwise")
-		(at 37.084 85.598 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1986be9-e78d-4336-a45f-a1e26a0ac0ec")
-		(property "Reference" "U6"
-			(at 38.354 71.882 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74HC139"
-			(at 38.354 74.422 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
-			(at 37.084 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 37.084 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x08, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 37.084 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "488f6705-984c-4c6f-a020-26ca032d7726")
-		)
-		(pin "5"
-			(uuid "a8fcbe91-1913-4a85-bc93-6db6864b56d4")
-		)
-		(pin "4"
-			(uuid "6040574f-810b-446d-8439-7622aa406d55")
-		)
-		(pin "3"
-			(uuid "2731c6da-00f1-4c4f-8a88-b1ba74de8778")
-		)
-		(pin "2"
-			(uuid "39d3d5e6-b269-4032-8f73-b0080fec9852")
-		)
-		(pin "7"
-			(uuid "a17f34be-1c7b-4177-b052-b07b692fa97a")
-		)
-		(pin "9"
-			(uuid "9b5c8ed9-a163-4ea4-9466-8e899ed78a6f")
-		)
-		(pin "8"
-			(uuid "e2a812a6-895e-446b-ab50-d8e3e36cbfe6")
-		)
-		(pin "1"
-			(uuid "e0016362-a841-4db8-b9fb-94ff08713766")
-		)
-		(pin "10"
-			(uuid "1d0d1c2d-4138-4071-92e5-bd4f45e46c77")
-		)
-		(pin "11"
-			(uuid "c5cdef1b-24f5-405b-990d-6c0c4c45c5d7")
-		)
-		(pin "16"
-			(uuid "e00d5698-3c17-47a1-8245-9367eab8ec1b")
-		)
-		(pin "15"
-			(uuid "ae9e95e6-035c-4645-bf32-9e043f0b6752")
-		)
-		(pin "14"
-			(uuid "2b7ece27-87ed-4cb8-839d-daa39bbda79f")
-		)
-		(pin "13"
-			(uuid "b3fde4ac-85cf-4d45-a650-9d811fde8abe")
-		)
-		(pin "12"
-			(uuid "6bd59304-d150-4e00-88dd-586775e9b52e")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U6")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -16263,7 +12172,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:MMBT3904-TP")
-		(at 247.015 50.8 270)
+		(at 244.475 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16273,8 +12182,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4af0458-544b-4705-b592-96a2e2869a5a")
-		(property "Reference" "Q3"
-			(at 247.015 62.865 90)
+		(property "Reference" "Q2"
+			(at 244.475 62.865 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16284,7 +12193,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 247.015 65.405 90)
+			(at 244.475 65.405 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16294,7 +12203,7 @@
 			)
 		)
 		(property "Footprint" "FPGA_Common:SOT-23_MCC"
-			(at 247.015 50.8 0)
+			(at 244.475 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16306,7 +12215,7 @@
 			)
 		)
 		(property "Datasheet" "MMBT3904-TP"
-			(at 247.015 50.8 0)
+			(at 244.475 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16318,7 +12227,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.015 50.8 0)
+			(at 244.475 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16340,7 +12249,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "Q3")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -16424,109 +12333,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Network08")
-		(at 63.5 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ba381391-cce1-4297-8010-140d17b3c136")
-		(property "Reference" "RN4"
-			(at 73.66 176.7839 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7K"
-			(at 73.66 179.3239 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP9"
-			(at 75.565 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/31509/csc.pdf"
-			(at 63.5 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "8 resistor network, star topology, bussed resistors, small symbol"
-			(at 63.5 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "d4ed86b2-d811-4a8d-b01f-80f8a65c3fbe")
-		)
-		(pin "7"
-			(uuid "4235a984-32e0-4931-905e-da56066aa34c")
-		)
-		(pin "8"
-			(uuid "914e5e87-7183-4b93-8fc3-fdd692f2e958")
-		)
-		(pin "9"
-			(uuid "dc906da4-d105-4ec6-8906-8ee5641db749")
-		)
-		(pin "3"
-			(uuid "31e8271b-0d9e-4281-9896-3062193328c3")
-		)
-		(pin "4"
-			(uuid "c656eae2-a59b-4792-9806-7e3dae01d55c")
-		)
-		(pin "2"
-			(uuid "5686aac1-5805-48d0-8c2a-4878f1fe3b3c")
-		)
-		(pin "1"
-			(uuid "d7e22bd6-5533-408c-8551-aea7b9a5d30e")
-		)
-		(pin "5"
-			(uuid "87567734-69d9-4662-a875-5d184484aa41")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "RN4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 259.08 110.49 90)
 		(unit 1)
@@ -16604,8 +12410,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 118.11 101.6 90)
+		(lib_id "power:GND")
+		(at 124.46 44.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16613,9 +12419,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c68d8747-a3a6-48c9-bdda-dae9f10e7004")
-		(property "Reference" "#PWR0102"
-			(at 121.92 101.6 0)
+		(uuid "c12e054f-efe0-4302-9bcf-20feffe7f80e")
+		(property "Reference" "#PWR0111"
+			(at 118.11 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16625,19 +12431,19 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 114.3 101.6 90)
+		(property "Value" "GND"
+			(at 120.65 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 101.6 0)
+			(at 124.46 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16648,7 +12454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 101.6 0)
+			(at 124.46 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16659,7 +12465,85 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 101.6 0)
+			(at 124.46 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a38dcd5a-77d0-4cdb-8115-860e2cbb2c08")
+		)
+		(instances
+			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
+				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 125.222 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c68d8747-a3a6-48c9-bdda-dae9f10e7004")
+		(property "Reference" "#PWR0102"
+			(at 129.032 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 121.412 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.222 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.222 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.222 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16683,7 +12567,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 236.855 54.61 180)
+		(at 234.95 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16692,8 +12576,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c775461c-27a2-4830-a1b6-01b44fb352b6")
-		(property "Reference" "R15"
-			(at 234.823 54.61 90)
+		(property "Reference" "R26"
+			(at 232.918 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16703,7 +12587,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 236.855 54.61 90)
+			(at 234.95 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16713,7 +12597,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 238.633 54.61 90)
+			(at 236.728 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16724,7 +12608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.855 54.61 0)
+			(at 234.95 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16735,7 +12619,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.855 54.61 0)
+			(at 234.95 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16754,7 +12638,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R15")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -16762,7 +12646,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 36.068 20.32 0)
+		(at 43.18 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16772,7 +12656,7 @@
 		(dnp no)
 		(uuid "c9fcd4de-20ed-457c-ae04-790ecda35d44")
 		(property "Reference" "#PWR071"
-			(at 36.068 24.13 0)
+			(at 43.18 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16783,7 +12667,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 36.068 16.51 0)
+			(at 43.18 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16793,7 +12677,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.068 20.32 0)
+			(at 43.18 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16804,7 +12688,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.068 20.32 0)
+			(at 43.18 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16815,7 +12699,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 36.068 20.32 0)
+			(at 43.18 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16839,7 +12723,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:MMBT3904-TP")
-		(at 248.285 80.01 270)
+		(at 245.11 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16849,8 +12733,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca40cf23-1484-4885-963c-47cf17f2c7a4")
-		(property "Reference" "Q6"
-			(at 248.285 92.075 90)
+		(property "Reference" "Q3"
+			(at 245.11 92.075 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16860,7 +12744,7 @@
 			)
 		)
 		(property "Value" "MMBT3904-TP"
-			(at 248.285 94.615 90)
+			(at 245.11 94.615 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16870,7 +12754,7 @@
 			)
 		)
 		(property "Footprint" "FPGA_Common:SOT-23_MCC"
-			(at 248.285 80.01 0)
+			(at 245.11 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16882,7 +12766,7 @@
 			)
 		)
 		(property "Datasheet" "MMBT3904-TP"
-			(at 248.285 80.01 0)
+			(at 245.11 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16894,7 +12778,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 248.285 80.01 0)
+			(at 245.11 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16916,7 +12800,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "Q6")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -16934,7 +12818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca416f42-a0b2-46d7-b67f-622cc5d5b99e")
-		(property "Reference" "C18"
+		(property "Reference" "C6"
 			(at 62.23 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16998,7 +12882,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C18")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -17006,7 +12890,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:SN74LVC245AN")
-		(at 80.01 40.132 0)
+		(at 88.9 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17016,8 +12900,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca43d768-cb83-4a3b-9998-a1fbe671d318")
-		(property "Reference" "U13"
-			(at 82.1533 23.622 0)
+		(property "Reference" "U3"
+			(at 91.0433 22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17028,8 +12912,7 @@
 			)
 		)
 		(property "Value" "74LVC245"
-			(at 82.0294 22.352 0)
-			(hide yes)
+			(at 91.0433 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17040,7 +12923,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 80.01 59.182 0)
+			(at 88.9 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17051,7 +12934,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf"
-			(at 80.01 47.752 0)
+			(at 88.9 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17062,7 +12945,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 40.132 0)
+			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17135,7 +13018,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U13")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -17152,7 +13035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb573a57-a2b9-4383-a00e-79fb9fa14577")
-		(property "Reference" "R13"
+		(property "Reference" "R29"
 			(at 24.892 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17214,7 +13097,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R13")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -17298,161 +13181,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 57.15 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ceec56af-10ee-400e-8574-16004702a947")
-		(property "Reference" "#PWR0116"
-			(at 57.15 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 57.15 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15bb494d-1d5b-48eb-8691-0078cd8fcce9")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 123.19 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d48f8d93-683c-49e2-801d-3500085d3fac")
-		(property "Reference" "#PWR0125"
-			(at 198.12 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 200.66 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 204.47 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "efd85eaf-7a59-436c-aec9-6229cf474f6d")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR0125")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 40.64 130.81 0)
 		(unit 1)
@@ -17464,7 +13192,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7930d53-44b6-4d7b-91ce-0b4c4d8dc752")
-		(property "Reference" "C15"
+		(property "Reference" "C4"
 			(at 44.45 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17528,7 +13256,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C15")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -17623,7 +13351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e163c6d2-208a-43ec-8008-0fe85fdc7c4f")
-		(property "Reference" "R26"
+		(property "Reference" "R31"
 			(at 41.402 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17685,84 +13413,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 67.31 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1807453-f6dc-4777-9617-f39e03c38c86")
-		(property "Reference" "#PWR086"
-			(at 67.31 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 67.31 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c5041de-5da8-4837-9c2a-321823553efe")
-		)
-		(instances
-			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
-				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "#PWR086")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -17847,7 +13498,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 115.316 50.546 90)
+		(at 124.46 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17857,7 +13508,7 @@
 		(dnp no)
 		(uuid "ec3ea63b-4844-43d0-95d4-dbb6daa3c833")
 		(property "Reference" "#PWR0101"
-			(at 119.126 50.546 0)
+			(at 128.27 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17868,7 +13519,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 111.506 50.546 90)
+			(at 120.65 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17879,7 +13530,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.316 50.546 0)
+			(at 124.46 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17890,7 +13541,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.316 50.546 0)
+			(at 124.46 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17901,7 +13552,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.316 50.546 0)
+			(at 124.46 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17924,6 +13575,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 124.46 41.91 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f416e07c-caff-4be6-98bf-d2e95a9e586a")
+		(property "Reference" "#PWR0110"
+			(at 118.11 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1d682ad-1500-4546-82fd-896c85caad2d")
+		)
+		(instances
+			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
+				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 22.86 130.81 0)
 		(unit 1)
@@ -17935,7 +13664,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f753f3fb-4596-4616-93dc-97b86e460881")
-		(property "Reference" "C13"
+		(property "Reference" "C7"
 			(at 26.67 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17999,7 +13728,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "C13")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -18007,7 +13736,7 @@
 	)
 	(symbol
 		(lib_id "FPGA_Common:SN74LVC245AN")
-		(at 128.016 40.386 0)
+		(at 137.16 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18017,8 +13746,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb7fbe5c-28d2-4225-bcfe-55eef293ee47")
-		(property "Reference" "U15"
-			(at 130.1593 23.876 0)
+		(property "Reference" "U5"
+			(at 139.3033 19.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18029,8 +13758,7 @@
 			)
 		)
 		(property "Value" "74LVC245"
-			(at 130.0354 22.606 0)
-			(hide yes)
+			(at 139.3033 21.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18041,7 +13769,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 128.016 59.436 0)
+			(at 137.16 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18052,7 +13780,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf"
-			(at 128.016 48.006 0)
+			(at 137.16 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18063,7 +13791,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.016 40.386 0)
+			(at 137.16 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18136,7 +13864,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "U15")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -18144,7 +13872,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 243.205 50.8 270)
+		(at 240.665 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18153,8 +13881,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdbb0bf4-0d94-410c-bd5d-fe6e0cc980af")
-		(property "Reference" "R21"
-			(at 243.205 52.832 90)
+		(property "Reference" "R25"
+			(at 240.792 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18164,7 +13892,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 243.205 50.8 90)
+			(at 240.665 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18174,7 +13902,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 243.205 49.022 90)
+			(at 240.665 49.022 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18185,7 +13913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.205 50.8 0)
+			(at 240.665 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18196,7 +13924,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.205 50.8 0)
+			(at 240.665 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18215,7 +13943,7 @@
 		(instances
 			(project "Dual DIL-34 GIME Tang Nano 20K Carrier"
 				(path "/7a6785b1-1514-406c-a89a-db8df3071305"
-					(reference "R21")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -18223,7 +13951,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 130.81 111.76 0)
+		(at 137.922 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18233,7 +13961,7 @@
 		(dnp no)
 		(uuid "ff80d941-4814-4b7d-a9ed-add80be9ccef")
 		(property "Reference" "#PWR0119"
-			(at 130.81 118.11 0)
+			(at 137.922 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18244,7 +13972,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 130.81 115.57 0)
+			(at 137.922 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18254,7 +13982,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 111.76 0)
+			(at 137.922 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18265,7 +13993,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 111.76 0)
+			(at 137.922 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18276,7 +14004,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 111.76 0)
+			(at 137.922 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

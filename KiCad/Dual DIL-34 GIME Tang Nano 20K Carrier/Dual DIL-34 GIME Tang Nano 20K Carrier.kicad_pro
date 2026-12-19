@@ -512,7 +512,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.16,
+        "clearance": 0.14,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -523,7 +523,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.16,
+        "track_width": 0.14,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -722,7 +722,7 @@
         "uuid": "7a6785b1-1514-406c-a89a-db8df3071305"
       }
     ],
-    "used_designators": "#PWR28,#PWR33-36,#PWR38,#PWR63-64,#PWR70-75,#PWR79,#PWR81-83,#PWR85-86,#PWR89-90,#PWR93-95,#PWR100-102,#PWR104,#PWR106-108,#PWR112-116,#PWR119,#PWR122-125,#PWR128,#PWR130-131,#PWR134-136,#PWR138-146,C13-16,C18-19,C22-23,C32-33,D4,J1-4,J10,J12,J16-17,J19,Q1,Q3,Q6,R13-15,R18-22,R25-26,RN3-4,U1-4,U6,U13-17,U22",
+    "used_designators": "#PWR28,#PWR33-36,#PWR38,#PWR63-64,#PWR70-75,#PWR79,#PWR81-83,#PWR85-86,#PWR89-90,#PWR93-95,#PWR100-102,#PWR104-116,#PWR119-120,#PWR122-125,#PWR128,#PWR130-131,#PWR134-136,#PWR138-146,C13-16,C18-19,C22-23,C32-33,D4,J1-4,J10,J12,J16-17,J19,Q1,Q3,Q6,R13-15,R18-22,R25-26,RN3-4,U1-4,U6,U13-18,U22",
     "variants": []
   },
   "sheets": [
