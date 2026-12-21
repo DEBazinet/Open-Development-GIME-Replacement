@@ -1,0 +1,12 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C22, C3, C4, C5, C6, C7",0805,6,104,
+C23,CP_Radial_D5.0mm_P2.50mm,1,100uF,
+D1,D_SMA,1,SS14,
+"J2, J3",PinHeader_2x17_P2.54mm_Vertical,2,Conn_02x17_Odd_Even,
+"Q1, Q2, Q3",SOT-23_MCC,3,MMBT3904-TP,
+"R23, R25, R27, R29",0805,4,4.7K,
+"R24, R26, R28",0805,3,10K,
+"R30, R31",0805,2,47K,
+U1,Tang_Nano_20k,1,Tang_Nano_20k,
+"U2, U3, U4, U5",TSSOP-20_4.4x6.5mm_P0.65mm,4,74LVC245,
+U6,TSSOP-20_4.4x6.5mm_P0.65mm,1,74HCT245,
